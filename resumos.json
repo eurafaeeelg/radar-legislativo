@@ -306,5 +306,45 @@
    "Pode pressionar as contas públicas ao fixar a vigência do programa social até 2031"
   ],
   "fonte": "texto integral"
+ },
+ "2660724": {
+  "resumo": "O projeto torna obrigatório o uso de reconhecimento facial para o cadastro e a ativação de linhas de celular pré-pago. A exigência não poderá ser substituída por outro meio de identificação e também valerá para representantes de empresas que cadastrarem linhas corporativas. O objetivo é assegurar que a pessoa contratando o serviço seja de fato a titular dos dados informados.",
+  "mudancas": [
+   "O consumidor terá que realizar verificação biométrica por reconhecimento facial para ativar um chip de celular pré-pago.",
+   "Fica proibida a dispensa ou o uso de outros métodos de identificação no lugar da biometria facial.",
+   "Para linhas em nome de empresas, o reconhecimento facial deverá ser feito pelo representante legal ou procurador.",
+   "O órgão regulador de telecomunicações definirá as regras técnicas operacionais, seguindo as diretrizes da Lei Geral de Proteção de Dados (LGPD)."
+  ],
+  "a_favor": [
+   "Dificulta fraudes e a criação de cadastros com identidades falsas ou documentos de terceiros.",
+   "Auxilia no combate a crimes como estelionatos, golpes eletrônicos e extorsões praticados por meio de linhas telefônicas.",
+   "Aumenta a proteção do consumidor ao evitar que seus dados pessoais sejam usados indevidamente para habilitar linhas."
+  ],
+  "contra": [
+   "Envolve a coleta e o armazenamento massivo de dados biométricos faciais, classificados como dados pessoais sensíveis.",
+   "A proibição de métodos alternativos de identificação pode criar barreiras para usuários que enfrentem falhas técnicas ou dificuldades de acesso.",
+   "O prazo de 30 dias após a publicação pode ser desafiador para a implementação de toda a infraestrutura técnica e regulatória exigida."
+  ],
+  "fonte": "texto integral"
+ },
+ "2660453": {
+  "resumo": "O projeto prevê o corte temporário de gastos das emendas parlamentares caso o governo esteja próximo de descumprir o limite da meta fiscal. As reduções serão de 20% para emendas de comissão e de 10% para emendas individuais e de bancada estadual até a publicação do relatório fiscal seguinte. A proposta garante a proteção dos recursos mínimos destinados à saúde pública.",
+  "mudancas": [
+   "Corte temporário de 20% nas emendas de comissão quando o resultado fiscal atingir a margem inferior de tolerância da meta.",
+   "Corte temporário de 10% nas emendas individuais e de bancada estadual na mesma condição de risco fiscal.",
+   "Garantia de que o percentual mínimo destinado a ações e serviços públicos de saúde seja mantido sem redução.",
+   "Manutenção da prerrogativa do Poder Legislativo de definir quais prioridades serão preservadas durante os cortes."
+  ],
+  "a_favor": [
+   "Segundo a justificativa, a medida faz com que o Congresso compartilhe com o Executivo o esforço de ajuste e responsabilidade fiscal.",
+   "O autor aponta que a restrição é temporária e excepcional, vigorando somente enquanto durar a situação de risco fiscal.",
+   "O texto assegura que os recursos essenciais e os percentuais mínimos voltados à saúde pública continuem preservados."
+  ],
+  "contra": [
+   "Críticos podem apontar que a retenção de até 20% das emendas de comissão diminui recursos para projetos setoriais no Parlamento.",
+   "A contenção de 10% nas emendas individuais e de bancada pode reduzir temporariamente repasses para obras e projetos em estados e municípios.",
+   "A oscilação bimestral baseada nos relatórios de receitas e despesas pode gerar incerteza no planejamento e na execução dos recursos indicados."
+  ],
+  "fonte": "texto integral"
  }
 }
