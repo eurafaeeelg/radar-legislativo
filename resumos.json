@@ -346,5 +346,42 @@
    "A oscilação bimestral baseada nos relatórios de receitas e despesas pode gerar incerteza no planejamento e na execução dos recursos indicados."
   ],
   "fonte": "texto integral"
+ },
+ "2660953": {
+  "resumo": "O projeto estabelece que a Polícia Federal deve obrigatoriamente investigar organizações criminosas que atuam em mais de um estado ou internacionalmente, sem depender de aval ministerial. Além disso, transfere os processos e julgamentos desses grupos e de seus crimes para a Justiça Federal. A proposta também define regras de cooperação e repasse de casos entre as polícias estaduais e federais.",
+  "mudancas": [
+   "A Polícia Federal passa a ser obrigada a investigar crimes de facções que operem em mais de um estado ou país, sem precisar de autorização do Ministro da Justiça.",
+   "A Justiça Federal passa a ser responsável por julgar os integrantes e os crimes ligados a essas organizações interestaduais ou transnacionais.",
+   "Órgãos de segurança dos estados devem comunicar formalmente à Polícia Federal e ao Ministério Público Federal sempre que detectarem atuação de crime organizado interestadual.",
+   "As polícias estaduais continuam autorizadas a adotar medidas urgentes imediatas para proteger vítimas, preservar provas e interromper crimes em andamento."
+  ],
+  "a_favor": [
+   "Evita a divisão e o isolamento de investigações entre diferentes estados, permitindo combater as chefias e as rotas financeiras do crime de forma uniforme em todo o país.",
+   "Dá mais agilidade à Polícia Federal ao retirar a exigência burocrática de autorização expressa do Ministério da Justiça para atuar.",
+   "Incentiva o trabalho conjunto por meio de forças-tarefa e compartilhamento de inteligência entre União e estados."
+  ],
+  "contra": [
+   "Pode sobrecarregar a estrutura operacional e o orçamento da Polícia Federal e da Justiça Federal com um volume elevado de inquéritos e processos.",
+   "Risco de divergências ou atrasos sobre quais investigações devem ser enviadas à esfera federal e quais permanecem na esfera estadual.",
+   "A transferência de atribuições pode ser vista como uma redução da autonomia e do papel das polícias civis estaduais no combate a esses grupos."
+  ],
+  "fonte": "texto integral"
+ },
+ "2660824": {
+  "resumo": "A Medida Provisória nº 1.403 libera um crédito extraordinário de R$ 11,012 bilhões para o Ministério de Minas e Energia. O montante é direcionado para a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) cobrir despesas com subvenções econômicas ligadas ao óleo diesel e aos biocombustíveis. A medida tem aplicação imediata a partir de sua publicação oficial.",
+  "mudancas": [
+   "Abertura de mais de R$ 11 bilhões em crédito orçamentário extraordinário no âmbito federal.",
+   "Destinação de recursos para subsidiar a produção e a importação de óleo diesel rodoviário e suas correntes.",
+   "Concessão de apoio financeiro (subvenção) a produtores e cooperativas de biocombustíveis destinados ao consumo final.",
+   "Atribuição da execução dos recursos e programas à Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP)."
+  ],
+  "a_favor": [
+   "Viabiliza o cumprimento dos pagamentos de subvenção econômica definidos por medidas provisórias e leis anteriores.",
+   "Garante a disponibilidade imediata de recursos para as políticas de apoio aos setores de diesel e biocombustíveis."
+  ],
+  "contra": [
+   "O documento não contém registros de argumentos contrários ou críticas à abertura do crédito extraordinário."
+  ],
+  "fonte": "texto integral"
  }
 }
