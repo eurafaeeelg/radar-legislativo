@@ -400,5 +400,217 @@
    "O documento publicado não contém a exposição de motivos nem apresenta justificativas ou argumentos contrários à abertura dos créditos."
   ],
   "fonte": "texto integral"
+ },
+ "2662227": {
+  "resumo": "O projeto estabelece regras nacionais para a organização, formação e funcionamento das Polícias Municipais em todo o país. Ele regulamenta a transformação das atuais Guardas Municipais em policiais municipais por meio de leis locais, exigindo plano de transição e adequação curricular. Além disso, fixa regras para controle de armas, avaliação psicológica contínua e programas de saúde ocupacional para os agentes.",
+  "mudancas": [
+   "Municípios poderão transformar Guardas Municipais em Polícias Municipais por meio de lei municipal específica e plano de transição.",
+   "Novos policiais municipais deverão cumprir curso de formação inicial de no mínimo 1.200 horas (com 300 horas de estágio) e 80 horas anuais de atualização.",
+   "Os agentes atuais das guardas passarão por avaliação de formação e deverão fazer complementação curricular para assumir novas atribuições.",
+   "Ficam instituídas regras nacionais rígidas para controle e rastreamento de armas, munições e avaliação psicológica periódica da corporação."
+  ],
+  "a_favor": [
+   "Padroniza a qualificação técnica e a capacitação em direitos humanos e uso proporcional da força em nível nacional.",
+   "Traz maior segurança jurídica para a atuação dos agentes de segurança nos municípios.",
+   "Aumenta o controle sobre o uso de armamento e garante acompanhamento psicológico e de saúde ocupacional aos profissionais."
+  ],
+  "contra": [
+   "Pode impor custos orçamentários elevados aos municípios para cumprir as exigências de treinamento, estrutura e equipamentos.",
+   "Pequenas cidades podem ter dificuldades técnicas e operacionais para atingir a carga horária e os padrões de acreditação exigidos.",
+   "Críticos costumam apontar riscos de conflito de competência e sobreposição de funções com as polícias estaduais existentes."
+  ],
+  "fonte": "texto integral"
+ },
+ "2662221": {
+  "resumo": "O projeto de lei define regras nacionais para a criação, organização e manutenção de polícias municipais no Brasil. Para funcionar, a corporação deverá comprovar capacidade de atendimento, planejamento financeiro para pelo menos dez anos e obter um certificado de acreditação oficial. A proposta também estabelece fiscalizações regulares e prevê a possibilidade de suspensão das atividades caso as exigências mínimas não sejam cumpridas.",
+  "mudancas": [
+   "Prefeituras precisarão apresentar estudo financeiro detalhado com projeção para 10 anos e plano operacional antes de criar uma polícia municipal.",
+   "A criação e a continuidade das atividades policiais dependerão de aprovação formal (acreditação) concedida por órgão competente e de avaliações periódicas.",
+   "Municípios que já possuem corporações constituídas terão o prazo de 24 meses para adequar seus planos e documentos às novas regras.",
+   "A instituição que não mantiver equipamentos adequados, capacitação ou recursos suficientes poderá sofrer restrições ou ter sua autorização de funcionamento suspensa."
+  ],
+  "a_favor": [
+   "Evita a criação de forças policiais sem planejamento orçamentário sólido ou dependentes de receitas temporárias que possam quebrar as contas do município.",
+   "Assegura padrões mínimos de segurança e trabalho, impedindo que policiais atuem sem o treinamento, viaturas e equipamentos de proteção necessários.",
+   "Garante fiscalização contínua e critérios técnicos objetivos, aumentando o controle sobre a atuação policial e protegendo os cidadãos."
+  ],
+  "contra": [
+   "A exigência de estudos complexos e planos decenais pode dificultar ou inviabilizar a criação de polícias por cidades de menor porte.",
+   "A necessidade de autorização e fiscalização por órgãos externos, como o Conselho Estadual de Segurança Pública, pode ser vista como uma redução da autonomia dos prefeitos.",
+   "Risco de interrupção ou restrição dos serviços de patrulhamento caso o município enfrente crises orçamentárias ou problemas na renovação do certificado."
+  ],
+  "fonte": "texto integral"
+ },
+ "2662201": {
+  "resumo": "O projeto estabelece regras para fiscalizar, manter, suspender e cancelar a autorização oficial de funcionamento das Polícias Municipais. A proposta cria critérios de controle e avaliação da capacidade técnica, operacional e financeira dessas corporações. Também prevê prazos e planos de correção de irregularidades antes da aplicação de punições definitivas.",
+  "mudancas": [
+   "Cria regras e critérios nacionais para fiscalizar as Polícias Municipais em áreas como treinamento, corregedoria e controle de armas.",
+   "Permite restringir atividades ou suspender a atuação policial de corporações que descumprirem normas de segurança ou requisitos legais.",
+   "Exige a apresentação de um plano de adequação formal para corrigir falhas antes de punições mais drásticas.",
+   "Garante que a perda ou suspensão da autorização policial não gere a demissão automática dos servidores nem a extinção imediata dos órgãos."
+  ],
+  "a_favor": [
+   "Padroniza a qualidade e a segurança das corporações ao exigir controle rígido de armamentos, ouvidoria e corregedoria.",
+   "Evita arbitrariedades e perseguições políticas ao exigir decisões técnicas fundamentadas e direito à ampla defesa.",
+   "Garante a continuidade dos serviços públicos ao priorizar a correção de falhas em vez de punições imediatas."
+  ],
+  "contra": [
+   "Pode impor exigências técnicas e financeiras difíceis de serem cumpridas por municípios de menor porte.",
+   "Gera risco de descontinuidade no policiamento local caso a corporação sofra medidas cautelares ou suspensões.",
+   "Pode ser visto como uma forma de intervenção externa na autonomia administrativa das prefeituras."
+  ],
+  "fonte": "texto integral"
+ },
+ "2500080": {
+  "resumo": "A proposta altera a Constituição para que a União coordene a segurança pública e o sistema penitenciário de forma integrada com estados e municípios, sem retirar o comando dos governadores sobre as polícias estaduais. O texto transforma a Polícia Rodoviária Federal em Polícia Viária Federal, ampliando sua atuação para hidrovias e ferrovias, e inclui formalmente as guardas municipais como órgãos de segurança pública autorizados a fazer policiamento ostensivo e comunitário. Além disso, a medida amplia a atuação da Polícia Federal contra milícias e organizações criminosas e proíbe o bloqueio de recursos dos fundos de segurança e penitenciário.",
+  "mudancas": [
+   "A Polícia Rodoviária Federal passa a se chamar Polícia Viária Federal, atuando também em ferrovias e hidrovias federais e podendo prestar apoio emergencial a estados.",
+   "As guardas municipais passam a ser reconhecidas na Constituição como forças de segurança pública, autorizadas a fazer policiamento ostensivo e comunitário nas cidades, sob fiscalização do Ministério Público.",
+   "A Polícia Federal ganha competência explícita na Constituição para investigar organizações criminosas, milícias privadas de repercussão interestadual ou internacional e crimes ambientais.",
+   "Fica proibido o congelamento (contingenciamento) do dinheiro do Fundo Nacional de Segurança Pública e do Fundo Penitenciário Nacional, além de se exigir corregedorias e ouvidorias autônomas para apurar a conduta de agentes."
+  ],
+  "a_favor": [
+   "Permite um combate mais integrado e estratégico contra o crime organizado e milícias, que hoje atuam além dos limites de um único estado.",
+   "Garante fluxo contínuo e estável de verbas para a segurança pública e para os presídios ao proibir o contingenciamento dos fundos federais.",
+   "Traz respaldo constitucional e regras claras para a atuação diária das guardas municipais na proteção urbana e comunitária."
+  ],
+  "contra": [
+   "Pode gerar receio de centralização excessiva de poder na União para editar normas gerais, afetando a autonomia de governadores na gestão da segurança local.",
+   "Risco de conflitos de competência e atritos operacionais entre as polícias estaduais, a Polícia Federal e a nova Polícia Viária Federal.",
+   "Críticos podem apontar o perigo de desvio de foco ou ampliação desmedida das funções das guardas municipais ao atuarem no policiamento ostensivo das ruas."
+  ],
+  "fonte": "texto integral"
+ },
+ "2481262": {
+  "resumo": "A proposta altera a Constituição para definir que apenas a União pode criar leis sobre defesa cibernética, segurança de bancos e transporte de valores. Além disso, determina que a União, os estados e os municípios têm o dever conjunto de cuidar da segurança digital dos serviços públicos. O objetivo central é unificar regras de proteção cibernética e de segurança financeira em todo o território nacional.",
+  "mudancas": [
+   "Apenas a União poderá legislar sobre normas de segurança cibernética voltadas aos serviços públicos.",
+   "Regras sobre funcionamento e segurança de agências bancárias, correspondentes e transporte de valores passam a ser exclusivas da esfera federal.",
+   "União, estados, Distrito Federal e municípios passam a ter o dever formal e compartilhado de proteger seus serviços públicos contra ataques e riscos digitais."
+  ],
+  "a_favor": [
+   "Padroniza regras de segurança cibernética e de agências bancárias em todo o país, evitando normas municipais e estaduais contraditórias.",
+   "Fortalece a proteção de sistemas e dados públicos contra crimes virtuais e invasões cibernéticas.",
+   "Garante maior clareza jurídica ao concentrar a regulamentação do sistema financeiro e de transporte de valores no governo federal."
+  ],
+  "contra": [
+   "Reduz a autonomia de estados e municípios para criar leis específicas de segurança bancária ou digital adaptadas às realidades locais.",
+   "Impõe a obrigação de zelar pela segurança cibernética a todos os entes federados sem indicar repasse direto de recursos técnicos ou financeiros para municípios menores.",
+   "Aumenta a centralização de competências regulatórias nas mãos da União."
+  ],
+  "fonte": "texto integral"
+ },
+ "2458742": {
+  "resumo": "A proposta inclui expressamente a primeira infância na Constituição como prioridade absoluta do Estado, da família e da sociedade. O texto também determina que a União, os estados e os municípios divulguem com clareza quanto dinheiro do orçamento é destinado a ações para a primeira infância, mulheres, crianças e idosos. A intenção é dar mais força às políticas voltadas aos primeiros anos de vida e aumentar a transparência dos gastos públicos.",
+  "mudancas": [
+   "A primeira infância passa a ser citada expressamente na Constituição como prioridade máxima em saúde, educação, convivência familiar e combate à violência.",
+   "Ações contra abusos, programas de saúde e acolhimento passam a enfatizar formalmente o atendimento desde os primeiros anos de vida.",
+   "Prefeituras, governos estaduais e governo federal deverão prestar contas publicamente de quanto orçaram e gastaram em políticas para crianças, mulheres, jovens e idosos.",
+   "As informações orçamentárias sobre esses públicos deverão ser divulgadas em linguagem simples e de fácil compreensão para qualquer cidadão."
+  ],
+  "a_favor": [
+   "Dá respaldo constitucional ao Marco Legal da Primeira Infância, garantindo que o cuidado com os primeiros anos de vida não dependa apenas de leis comuns.",
+   "Reconhece a importância crucial dos primeiros mil dias de vida para o desenvolvimento cerebral, emocional e físico das crianças.",
+   "Aumenta a transparência na administração pública ao exigir dados claros sobre onde os recursos para crianças e mulheres estão sendo aplicados."
+  ],
+  "contra": [
+   "Pode ser considerado redundante, já que a Constituição já assegura direitos e prioridade integral a todas as crianças de forma geral.",
+   "A criação de regras detalhadas de prestação de contas orçamentárias pode aumentar a carga burocrática para estados e municípios."
+  ],
+  "fonte": "texto integral"
+ },
+ "2436224": {
+  "resumo": "A proposta permite que auxiliares de enfermagem do serviço público federal passem para o cargo de técnico de enfermagem, desde que tenham o diploma da área e façam o pedido. O objetivo é regularizar a situação desses profissionais na rede federal de saúde, onde muitos já desempenham funções de nível técnico.",
+  "mudancas": [
+   "Servidores públicos federais que são auxiliares de enfermagem e têm diploma de técnico poderão pedir o enquadramento na carreira de técnico de enfermagem.",
+   "O governo federal deverá emitir documentos comprovando as atividades reais que os auxiliares realizam e reconhecer a atuação prática como técnicos.",
+   "A aplicação da mudança dependerá de regulamentação detalhada por meio de uma futura lei federal."
+  ],
+  "a_favor": [
+   "Reconhece formalmente a realidade dos hospitais federais, onde auxiliares já realizam tarefas complexas em UTIs, emergências e tratamentos intensivos.",
+   "Evita a interrupção de serviços e prejuízos no atendimento aos pacientes da rede federal caso esses profissionais deixassem de exercer funções técnicas.",
+   "Moderniza o quadro de pessoal do Ministério da Saúde, que não contava com o cargo na época de sua criação e ficou defasado."
+  ],
+  "contra": [
+   "Pode gerar impacto financeiro e aumento de gastos públicos com o pagamento de salários mais altos na carreira de técnico.",
+   "Tende a levantar questionamentos jurídicos por permitir a mudança para outro cargo público sem a aprovação em um novo concurso público.",
+   "Depende de regulamentação por lei complementar ou ordinária posterior, o que pode prolongar a indefinição sobre as regras de transição."
+  ],
+  "fonte": "texto integral"
+ },
+ "2662192": {
+  "resumo": "O projeto estabelece regras fiscais rígidas para municípios que desejam criar, manter ou expandir suas próprias Polícias Municipais. Para isso, a prefeitura precisará comprovar capacidade financeira para os dez anos seguintes, utilizando receitas próprias e sem violar os limites de gastos com servidores. A proposta também exige a publicação anual e detalhada de todos os custos da corporação em portal da internet.",
+  "mudancas": [
+   "A criação ou expansão de polícia municipal exigirá um plano de viabilidade financeira com projeções detalhadas para os dez anos seguintes.",
+   "O município precisará comprovar que consegue bancar os salários, armas, frotas e instalações com recursos próprios, sem depender exclusivamente de repasses temporários.",
+   "As cidades serão obrigadas a acompanhar os custos quadrimestralmente e publicar anualmente na internet todos os gastos com a corporação.",
+   "Municípios que já contam com polícia municipal terão doze meses para elaborar o plano de sustentabilidade financeira."
+  ],
+  "a_favor": [
+   "Evita o endividamento das prefeituras e impede a criação de estruturas de segurança que não possam ser mantidas a longo prazo.",
+   "Previne a falta de recursos básicos para o funcionamento da corporação, como salários em dia, viaturas funcionais e equipamentos adequados.",
+   "Garante transparência para a população acompanhar os custos reais da segurança pública municipal na internet."
+  ],
+  "contra": [
+   "Impõe exigências técnicas e burocráticas complexas, como projeções financeiras de dez anos, que podem sobrecarregar a gestão municipal.",
+   "Pode dificultar a criação ou expansão de forças de segurança em municípios menores que dependem fortemente de repasses e convênios.",
+   "Pode atrasar a resposta rápida das prefeituras a demandas urgentes de segurança pública devido aos rígidos critérios de planejamento fiscal prévio."
+  ],
+  "fonte": "texto integral"
+ },
+ "2662172": {
+  "resumo": "O projeto estabelece regras mais rígidas de transparência e rastreamento para os recursos das emendas parlamentares ao orçamento da União. Ele exige que cada emenda tenha um objetivo detalhado e seja acompanhada por um código único desde a indicação até o destino final. Além disso, determina o uso de contas bancárias exclusivas para cada repasse e proíbe saques de dinheiro em espécie.",
+  "mudancas": [
+   "Proíbe indicações genéricas, exigindo descrição exata, finalidade e localização do projeto a ser financiado.",
+   "Cria um código único para rastrear cada emenda em um portal aberto na internet, mostrando onde e para quem o dinheiro foi pago.",
+   "Obriga o uso de conta bancária exclusiva para cada emenda, permitindo apenas pagamentos eletrônicos e vetando saques em dinheiro vivo.",
+   "Exige que órgãos públicos publiquem critérios e cartilhas com prioridades antes de os parlamentares indicarem os recursos."
+  ],
+  "a_favor": [
+   "Facilita a fiscalização da sociedade e dos órgãos de controle sobre o destino real do dinheiro público.",
+   "Reduz riscos de desvios ao proibir saques em espécie e exigir a identificação nominal de quem recebe os pagamentos.",
+   "Ajuda a alinhar o uso das emendas com as prioridades técnicas e necessidades das políticas públicas."
+  ],
+  "contra": [
+   "Pode aumentar a burocracia e as exigências técnicas para prefeituras e entidades que recebem os recursos.",
+   "Cria dificuldades operacionais ao exigir a abertura e gestão de contas bancárias separadas para cada emenda individual.",
+   "Pode limitar a flexibilidade de deputados e senadores ao vincular suas indicações a parâmetros prévios definidos pelo Executivo."
+  ],
+  "fonte": "texto integral"
+ },
+ "2662103": {
+  "resumo": "O Projeto de Lei Complementar nº 331/2026 impede que empresas e pessoas que criam animais de estimação para venda participem do Simples Nacional ou se registrem como MEI. A proposta estabelece que esses criadores devem seguir as regras tributárias comuns aplicadas às demais empresas. A medida integra um conjunto de propostas legislativas voltado a desestimular o comércio de animais.",
+  "mudancas": [
+   "Empresas de criação de animais domésticos para venda deixam de poder aderir ao Simples Nacional.",
+   "Criadores comerciais de animais de estimação ficam proibidos de atuar sob a modalidade de Microempreendedor Individual (MEI).",
+   "Os estabelecimentos da categoria passam a ser enquadrados no regime tributário geral.",
+   "As novas regras de enquadramento entram em vigor no dia 1º de janeiro do ano seguinte ao da aprovação da lei."
+  ],
+  "a_favor": [
+   "O autor da proposta afirma que o Estado não deve conceder benefícios fiscais a atividades que ampliam o abandono e demandam gastos públicos com zoonoses.",
+   "Segundo a justificativa, a saída do modelo MEI ajuda a diminuir a informalidade e melhora a fiscalização sobre os criadouros.",
+   "O deputado defensor sustenta que a medida busca combater a superpopulação de animais urbanos e os consequentes maus-tratos."
+  ],
+  "contra": [
+   "Com base nas regras do projeto, pequenos criadores perdem o acesso a um regime de recolhimento tributário simplificado e favorecido.",
+   "A proposta transfere os criadores para o regime tributário geral, aumentando a complexidade das obrigações fiscais para os negócios do setor."
+  ],
+  "fonte": "texto integral"
+ },
+ "2648616": {
+  "resumo": "O documento reúne duas Medidas Provisórias que autorizam a liberação de recursos financeiros extraordinários pelo governo federal. A primeira medida destina quase R$ 6,5 bilhões para o financiamento de empresas exportadoras e seus fornecedores pelo Plano Brasil Soberano. A segunda medida libera R$ 300 milhões para medidas de proteção e defesa civil voltadas à gestão de riscos e desastres.",
+  "mudancas": [
+   "Abre crédito de R$ 6.494.296.446,00 para financiar pessoas físicas e empresas exportadoras e seus fornecedores no Plano Brasil Soberano.",
+   "Destina R$ 300.000.000,00 para o Ministério da Integração e do Desenvolvimento Regional aplicar em ações de proteção e defesa civil.",
+   "Disponibiliza os recursos de forma imediata a partir da data de publicação dos atos normativos."
+  ],
+  "a_favor": [
+   "Viabiliza recursos financeiros imediatos para operações de proteção e defesa civil.",
+   "Apoia financeiramente produtores, exportadores e fornecedores nacionais atendidos pelo Plano Brasil Soberano."
+  ],
+  "contra": [
+   "O documento oficial apenas publica os valores e ações, não contendo justificativas ou argumentos contrários explícitos."
+  ],
+  "fonte": "texto integral"
  }
 }
