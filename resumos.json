@@ -612,5 +612,237 @@
    "O documento oficial apenas publica os valores e ações, não contendo justificativas ou argumentos contrários explícitos."
   ],
   "fonte": "texto integral"
+ },
+ "2662401": {
+  "resumo": "O projeto zera o Imposto de Importação e o IPI sobre equipamentos e tecnologias assistivas voltados para pessoas com deficiência. A proposta inclui itens como cadeiras de rodas, próteses, aparelhos auditivos, softwares de acessibilidade e peças de manutenção. O objetivo é diminuir o preço desses produtos no mercado nacional.",
+  "mudancas": [
+   "Zera o Imposto de Importação e o IPI na compra nacional ou importação de cadeiras de rodas, próteses, órteses e aparelhos auditivos.",
+   "Estende a isenção tributária para peças de reposição e materiais usados no conserto e manutenção desses itens.",
+   "Inclui na isenção softwares de acessibilidade e tecnologias assistivas avançadas.",
+   "Determina que o Ministério dos Direitos Humanos elabore em até 180 dias a lista detalhada dos equipamentos tecnológicos contemplados."
+  ],
+  "a_favor": [
+   "Pode baratear equipamentos essenciais, facilitando o acesso de pessoas com deficiência a tecnologias modernas.",
+   "Promove maior autonomia, dignidade e inclusão social ao reduzir os custos de itens importados ou fabricados no país.",
+   "Ajuda a reduzir o custo de manutenção e compra de peças de reposição, que costumam encarecer o uso contínuo desses aparelhos."
+  ],
+  "contra": [
+   "Gera renúncia de receitas para a União sem indicar medidas de compensação orçamentária no texto do projeto.",
+   "A redução de impostos pode não ser integralmente repassada ao consumidor final pelos fabricantes e importadores.",
+   "Deixa a definição exata de quais softwares e tecnologias terão o benefício dependente de regulamentação posterior do Poder Executivo."
+  ],
+  "fonte": "texto integral"
+ },
+ "2662397": {
+  "resumo": "O projeto cria o Programa Nacional Juventude, Território, Talento e Oportunidade, voltado a crianças, adolescentes e jovens. A proposta busca mapear as realidades locais, oferecer formação cidadã e qualificação profissional, além de incentivar talentos e a inserção no mercado de trabalho. A iniciativa prevê a atuação conjunta e voluntária entre governo federal, estados, municípios e sociedade civil.",
+  "mudancas": [
+   "Criação de canais permanentes de escuta e busca ativa de jovens em situação de vulnerabilidade ou fora da escola.",
+   "Oferta de cursos de qualificação profissional, oficinas, mentorias e apoio a projetos empreendedores, culturais, esportivos e científicos.",
+   "Apoio à inserção no mercado de trabalho por meio de aprendizagem, estágios, primeiro emprego e acesso a microcrédito orientado.",
+   "Priorização no atendimento de grupos vulneráveis, como jovens que não estudam nem trabalham, moradores de periferias e egressos do sistema socioeducativo."
+  ],
+  "a_favor": [
+   "Busca enfrentar as altas taxas de desemprego e a falta de oportunidades entre jovens, especialmente nas periferias.",
+   "Reconhece e apoia iniciativas e negócios locais já criados pelos próprios jovens em suas comunidades.",
+   "Estimula a permanência na escola e alinha a qualificação profissional com as vocações econômicas de cada região."
+  ],
+  "contra": [
+   "A execução depende de disponibilidade no orçamento, sem garantia de fonte obrigatória ou contínua de recursos federais.",
+   "Por ter adesão voluntária de estados e municípios, o programa corre o risco de não ser adotado em todas as localidades.",
+   "Diversos pontos práticos de gestão, regras e funcionamento ficam dependentes de regulamentação posterior pelo Poder Executivo."
+  ],
+  "fonte": "texto integral"
+ },
+ "2662396": {
+  "resumo": "O projeto de lei altera as regras do Programa Acredita no Primeiro Passo para criar ações e metas específicas voltadas às pessoas com deficiência. O foco principal é estimular o empreendedorismo por meio de fomento, assistência técnica, educação financeira e facilitação do acesso ao crédito. Além disso, a proposta exige acessibilidade nas ações e um capítulo próprio na avaliação do programa para acompanhar os resultados desse público.",
+  "mudancas": [
+   "Criação de metas e ações específicas para incentivar o trabalho, a renda e o empreendedorismo de pessoas com deficiência.",
+   "Oferta de assistência técnica, capacitação em educação financeira e definição de metas de acesso ao crédito para os participantes.",
+   "Garantia de acessibilidade e adaptações razoáveis em todas as etapas, respeitando as escolhas dos participantes.",
+   "Inclusão obrigatória de um capítulo específico sobre o atendimento a esse grupo nos relatórios de avaliação do programa."
+  ],
+  "a_favor": [
+   "Fortalece a autonomia, a igualdade de oportunidades e a geração de renda de pessoas com deficiência.",
+   "Garante suporte prático por meio de crédito, capacitação e assistência técnica adaptada às necessidades do público.",
+   "Permite monitorar resultados concretos e corrigir falhas por meio de relatórios de avaliação específicos."
+  ],
+  "contra": [
+   "O próprio texto aponta que as pessoas com deficiência já constam como grupo prioritário na legislação e na regulamentação em vigor.",
+   "A inclusão de exigências e eixos específicos na lei federal pode diminuir a flexibilidade da gestão executiva do programa.",
+   "A proposta não detalha fontes de recursos adicionais nem limites financeiros para a implementação das metas de crédito e fomento."
+  ],
+  "fonte": "texto integral"
+ },
+ "2662395": {
+  "resumo": "O projeto estabelece regras para priorizar o atendimento de pistas e alertas sobre o paradeiro de crianças e adolescentes desaparecidos ou vítimas de sequestro. A proposta prevê o envio rápido e preferencial de informações obtidas por câmeras de segurança e sistemas de reconhecimento facial para os órgãos policiais. O texto também determina a validação humana das imagens e fixa regras de proteção de dados para os menores de idade.",
+  "mudancas": [
+   "Alertas sobre o possível paradeiro de crianças desaparecidas entram automaticamente em uma fila de atendimento prioritário nas centrais de segurança.",
+   "O uso de reconhecimento facial em câmeras públicas ou privadas passa a priorizar o envio imediato da pista para checagem policial.",
+   "Nenhuma medida restritiva de direitos pode ser tomada apenas com base no alerta automatizado, exigindo sempre a confirmação de um agente público.",
+   "Fica proibida a criação de cadastros biométricos gerais de menores de idade, restringindo o uso de dados faciais estritamente aos casos ativos de busca."
+  ],
+  "a_favor": [
+   "Acelera a resposta policial em situações de sequestro ou sumiço, onde as primeiras horas são decisivas para salvar vidas.",
+   "Facilita a troca rápida de informações e a integração entre centrais de segurança municipais e estaduais.",
+   "Traz salvaguardas contra abusos, como a exigência de conferência humana e testes contra falhas e vieses do reconhecimento facial."
+  ],
+  "contra": [
+   "Sistemas de reconhecimento facial podem cometer erros de identificação, gerando alarmes falsos e possíveis transtornos a pessoas inocentes.",
+   "Pode sobrecarregar as equipes policiais e plantões com a obrigação de responder rapidamente a um grande volume de alertas.",
+   "Exige padronização técnica e recursos operacionais que podem não estar igualmente disponíveis em todos os municípios e estados."
+  ],
+  "fonte": "texto integral"
+ },
+ "2662380": {
+  "resumo": "O projeto de lei altera a Lei de Licitações para permitir que estados, municípios e o Distrito Federal aprovem leis locais exigindo programas de integridade das empresas vencedoras de contratos públicos. Essa exigência poderá ser aplicada mesmo a contratos de valor inferior ao patamar de grande vulto definido na regra geral federal. O objetivo é permitir que cada ente federativo adapte as regras de controle e conformidade às suas necessidades locais.",
+  "mudancas": [
+   "Governos estaduais, municipais e distritais passam a ter autorização legal expressa para exigir programas de integridade em contratos de menor valor.",
+   "Empresas que vençam licitações locais poderão ser obrigadas a implantar regras internas de integridade e conformidade, caso haja lei local determinando essa exigência."
+  ],
+  "a_favor": [
+   "Concede maior autonomia para estados e municípios reforçarem o combate à corrupção e a fiscalização de contratos públicos locais.",
+   "Estimula a disseminação de práticas de governança e integridade entre empresas contratadas pelo poder público."
+  ],
+  "contra": [
+   "Pode gerar custos adicionais de implementação e burocracia para empresas contratadas em obras ou serviços de menor porte.",
+   "Risco de afastar pequenos e médios fornecedores que não tenham recursos para estruturar programas formais de integridade."
+  ],
+  "fonte": "texto integral"
+ },
+ "2662379": {
+  "resumo": "O projeto estabelece regras nacionais para reforçar a segurança no atendimento de crianças e adolescentes em hospitais e postos de saúde. A proposta exige protocolos específicos para evitar erros médicos, garante equipes preparadas e determina que os pais tenham informações claras e acesso facilitado ao prontuário. Além disso, assegura apoio psicológico e social aos familiares em casos de complicações graves ou óbito do paciente pediátrico.",
+  "mudancas": [
+   "Acesso facilitado e transparente dos pais ou responsáveis ao prontuário e ao estado de saúde da criança.",
+   "Criação de protocolos padronizados para aplicação segura de medicamentos e identificação de pacientes infantis.",
+   "Oferta obrigatória de suporte psicológico e social para a família em casos de incidentes graves ou falecimento.",
+   "Preferência pelo atendimento feito por médicos especialistas em pediatria e instituição do Dia de Conscientização sobre Segurança no Atendimento Pediátrico em 23 de novembro."
+  ],
+  "a_favor": [
+   "Reduz a ocorrência de erros médicos evitáveis, como trocas de medicação e falhas de identificação em crianças.",
+   "Assegura transparência e amparo emocional aos familiares em momentos difíceis de internação ou luto.",
+   "Incentiva a melhoria da capacitação das equipes de saúde voltadas para o atendimento de urgência infantil."
+  ],
+  "contra": [
+   "Pode ser difícil de cumprir em municípios menores devido à escassez de médicos pediatras no país.",
+   "Tende a elevar os custos operacionais de clínicas e hospitais para adequação de equipes e novos protocolos.",
+   "Deixa pontos centrais para regulamentação posterior, gerando dúvidas sobre como e quando as exigências serão cobradas."
+  ],
+  "fonte": "texto integral"
+ },
+ "2662371": {
+  "resumo": "O projeto permite que recursos do Fundo de Investimento em Infraestrutura Social sejam usados em obras de saneamento básico no campo. A proposta destina até 3% do orçamento anual do fundo para esses programas e prevê a destinação prioritária de emendas parlamentares. O foco do atendimento são agricultores familiares, pequenos proprietários rurais e comunidades tradicionais.",
+  "mudancas": [
+   "Autoriza o uso de recursos a fundo perdido do FIIS para projetos de saneamento básico em áreas rurais.",
+   "Prioriza o atendimento a famílias da agricultura familiar, pequenos imóveis rurais e povos tradicionais.",
+   "Limita em até 3% do orçamento anual do fundo a verba que pode ir para ações de saneamento rural do Plano Nacional de Saneamento Básico.",
+   "Permite direcionar prioritariamente emendas parlamentares para financiar essas ações de saneamento no campo."
+  ],
+  "a_favor": [
+   "Leva investimentos de água e esgoto para áreas rurais e populações vulneráveis frequentemente esquecidas.",
+   "Permite apoio financeiro não reembolsável gerido por ministérios ou parcerias para viabilizar projetos locais.",
+   "Estimula o desenvolvimento da agricultura familiar e a permanência das pessoas no campo com melhor qualidade de vida."
+  ],
+  "contra": [
+   "Pode gerar disputa de recursos com outras áreas sociais essenciais atendidas pelo fundo, como educação, saúde e segurança pública.",
+   "O teto de até 3% da dotação anual do fundo pode ser considerado insuficiente diante do déficit de saneamento no campo.",
+   "A reserva prioritária para emendas parlamentares e programas específicos pode engessar a gestão e a flexibilidade do fundo."
+  ],
+  "fonte": "texto integral"
+ },
+ "2662268": {
+  "resumo": "O projeto cria regras para identificar pessoas e empresas ligadas a facções criminosas violentas, grupos paramilitares ou milícias e impedir sua atuação junto ao poder público. Ele autoriza a Controladoria-Geral da União (CGU) a cancelar contratos públicos, bloquear benefícios fiscais e proibir esses agentes de participar de licitações. Essas medidas administrativas podem ser adotadas mesmo sem uma condenação prévia na Justiça criminal.",
+  "mudancas": [
+   "Empresas e pessoas vinculadas ao crime organizado podem ter contratos com o governo cancelados e ficar proibidas de licitar por até seis anos.",
+   "Indivíduos identificados como ligados a esses grupos podem ser afastados ou proibidos de exercer cargos em comissão e funções de chefia na administração pública.",
+   "Licitantes passam a ser obrigados a apresentar declaração formal de que sócios e dirigentes não possuem ligação com facções ou milícias.",
+   "A CGU ganha poder para aplicar medidas cautelares imediatas, como suspender repasses e pagamentos públicos, antes da conclusão do processo."
+  ],
+  "a_favor": [
+   "Evita que recursos públicos e órgãos estatais sejam usados para financiar ou fortalecer facções criminosas e milícias.",
+   "Permite uma resposta rápida do Estado contra a infiltração de criminosos na economia formal sem depender da lentidão dos processos penais.",
+   "Preserva empresas de boa-fé que mantêm controles internos de integridade e comunicam irregularidades às autoridades."
+  ],
+  "contra": [
+   "Permite a imposição de medidas cautelares graves, como corte de pagamentos e suspensão de contratos, antes mesmo de a defesa se manifestar.",
+   "Aplica penalidades pesadas na esfera administrativa independentemente de investigação ou decisão definitiva na Justiça criminal.",
+   "Cria presunção de conhecimento sobre a origem ilícita de valores recebidos caso não sejam feitas certas diligências, o que pode gerar insegurança jurídica para negócios formais."
+  ],
+  "fonte": "texto integral"
+ },
+ "2662393": {
+  "resumo": "A proposta altera a Constituição Federal para estabelecer que a União é responsável por custear a polícia civil, a polícia penal, a polícia militar e os bombeiros do Distrito Federal. O financiamento dessas forças de segurança e de outros serviços públicos passa a ser feito pelo Fundo Constitucional do Distrito Federal (FCDF), conforme os limites da lei. Além disso, o texto revoga a regra constitucional anterior que previa lei federal para tratar do uso dessas corporações pelo governo local.",
+  "mudancas": [
+   "A Constituição passa a prever expressamente o custeio, pela União, da polícia civil, polícia penal, polícia militar e bombeiros do Distrito Federal.",
+   "Fica estabelecido no texto constitucional que os recursos e a assistência financeira ocorrem por meio do Fundo Constitucional do Distrito Federal (FCDF), segundo os limites fixados na lei federal que o institui.",
+   "É revogado o § 4º do art. 32 da Constituição, que determinava que lei federal disporia sobre a utilização dessas forças de segurança pelo Governo do Distrito Federal."
+  ],
+  "a_favor": [
+   "Insere diretamente na Constituição a previsão do Fundo Constitucional do Distrito Federal (FCDF) como fonte de custeio da segurança pública e de serviços locais.",
+   "Delimita a assistência financeira e o custeio da União às formas e aos limites fixados pela legislação federal que disciplina o fundo."
+  ],
+  "contra": [
+   "O documento apresentado não traz justificativa formal anexada para demonstrar o impacto da mudança de redação sobre a gestão das corporações.",
+   "A proposta retira do texto constitucional a menção expressa à lei federal reguladora da utilização das forças de segurança pelo Governo do Distrito Federal."
+  ],
+  "fonte": "texto integral"
+ },
+ "2631190": {
+  "resumo": "A proposta permite que estados e municípios criem programas para incentivar a cultura e o esporte por meio do novo Imposto sobre Bens e Serviços (IBS). Com isso, empresas que doarem ou patrocinarem projetos nessas áreas poderão receber créditos para abater desse imposto. A medida busca garantir a continuidade de incentivos locais que deixariam de existir com o fim do ICMS e do ISS.",
+  "mudancas": [
+   "Empresas que financiarem projetos culturais e esportivos aprovados poderão receber créditos do IBS para abater seus tributos.",
+   "Estados e municípios ganham permissão para criar leis locais de incentivo à cultura e ao esporte ligadas ao novo imposto.",
+   "O Comitê Gestor do IBS passará a definir regras e limites nacionais uniformes para a liberação desses créditos.",
+   "O valor do benefício concedido será descontado diretamente da fatia de arrecadação do estado ou município que conceder o incentivo."
+  ],
+  "a_favor": [
+   "Evita o colapso e o fim de programas locais de financiamento à cultura e ao esporte após a extinção do ICMS e do ISS.",
+   "Movimenta a economia criativa, o turismo e a geração de empregos sem configurar disputa prejudicial ou guerra fiscal entre regiões.",
+   "Preserva uma ferramenta essencial de responsabilidade social e política pública mantendo regras e limites controlados nacionalmente."
+  ],
+  "contra": [
+   "Abre uma exceção à regra geral da reforma tributária, que buscava proibir incentivos e benefícios fiscais para simplificar os impostos.",
+   "Pode diminuir a arrecadação líquida disponível para os estados e municípios que aderirem ao programa.",
+   "Pode incentivar pressões de outros setores da economia para também obterem concessões e abatimentos no IBS."
+  ],
+  "fonte": "texto integral"
+ },
+ "2662330": {
+  "resumo": "O projeto proíbe o governo federal de bloquear ou congelar recursos orçamentários destinados a ações de prevenção e combate à violência contra as mulheres e ao feminicídio. A proposta altera as regras fiscais vigentes para assegurar a continuidade do repasse de verbas a esses serviços, mesmo diante de metas de contenção de gastos públicos.",
+  "mudancas": [
+   "Protege o dinheiro destinado a programas de enfrentamento à violência contra as mulheres contra bloqueios e contingenciamentos do governo federal.",
+   "Ajuda a manter em funcionamento contínuo serviços de acolhimento e proteção, como casas-abrigo, centros de referência e a Casa da Mulher Brasileira.",
+   "Exige que as verbas protegidas estejam identificadas em ações orçamentárias específicas na lei orçamentária anual.",
+   "Passa a produzir efeitos a partir do planejamento do orçamento do ano seguinte ao de sua publicação."
+  ],
+  "a_favor": [
+   "Evita a interrupção de serviços essenciais de proteção à vida das mulheres sob a justificativa de cumprimento de metas fiscais.",
+   "Possui baixo impacto financeiro em relação ao total do orçamento da União, preservando a lógica fiscal geral.",
+   "Dá efetividade a deveres constitucionais e à Lei Maria da Penha ao garantir recursos permanentes para combater o feminicídio."
+  ],
+  "contra": [
+   "Pode reduzir a margem de manobra do Poder Executivo para fazer ajustes fiscais e cumprir limites de gastos.",
+   "A proibição de congelar verbas nessa área pode transferir a necessidade de cortes para outros serviços e políticas públicas em momentos de restrição orçamentária."
+  ],
+  "fonte": "texto integral"
+ },
+ "2662080": {
+  "resumo": "O projeto estabelece que os serviços financeiros prestados por cooperativas de crédito a seus associados terão alíquota zero dos impostos IBS e CBS. A proposta deixa claro que a isenção vale para todos os cooperados, inclusive pessoas físicas, MEIs e pequenos produtores rurais que não recolhem esses tributos regularmente. O objetivo é anular regras de decretos recentes que passaram a prever a tributação sobre essas operações, tarifas e comissões.",
+  "mudancas": [
+   "Garante alíquota zero de IBS e CBS nos serviços de crédito e financeiros prestados pela cooperativa aos seus cooperados.",
+   "Estende formalmente a isenção a associados que são pessoas físicas, microempreendedores (MEIs) e agricultores familiares.",
+   "Impede a cobrança dos novos impostos sobre tarifas e comissões cobradas pelas cooperativas de crédito.",
+   "Corrige restrições estabelecidas por regulamentos do governo para evitar o aumento de custos operacionais das cooperativas."
+  ],
+  "a_favor": [
+   "Evita o encarecimento de crédito e serviços financeiros para pessoas de menor renda e pequenos empreendedores.",
+   "Protege o atendimento presencial em municípios menores onde as cooperativas são a única instituição financeira existente.",
+   "Assegura o tratamento favorecido ao cooperativismo previsto na Constituição e dá segurança jurídica ao setor."
+  ],
+  "contra": [
+   "Contraria a regulamentação recente do governo federal, que buscou limitar a isenção apenas a quem está no regime tributário regular.",
+   "Pode diminuir a arrecadação esperada com a reforma tributária sobre o setor financeiro.",
+   "Pode gerar queixas sobre tratamento desigual em relação aos bancos tradicionais que atendem os mesmos clientes com incidência de impostos."
+  ],
+  "fonte": "texto integral"
  }
 }
