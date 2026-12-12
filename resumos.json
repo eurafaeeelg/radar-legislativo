@@ -1833,5 +1833,181 @@
    "Direciona grande volume de dinheiro público para produtores e importadores do setor de combustíveis."
   ],
   "fonte": "texto integral"
+ },
+ "2664830": {
+  "resumo": "O projeto estabelece novas regras para o atendimento ao consumidor no Código de Defesa do Consumidor, incluindo canais digitais e o uso de inteligência artificial. A proposta garante o acesso a atendentes humanos quando necessário e exige a preservação do histórico para evitar que o cliente tenha que repetir informações ao ser transferido.",
+  "mudancas": [
+   "Garante o direito de falar com um atendente humano caso os sistemas automatizados ou de inteligência artificial não resolvam o problema.",
+   "Obriga as empresas a manter o histórico do atendimento ao transferir o cliente entre robôs e atendentes humanos, evitando a repetição de dados.",
+   "Impede que a falta de identificação imediata trave o registro da queixa, facilitando a vida de quem teve o celular roubado ou perdeu o acesso às contas.",
+   "Exige comprovação da identidade do consumidor antes de liberar dados confidenciais ou realizar transações, visando coibir golpes."
+  ],
+  "a_favor": [
+   "Reduz a frustração de consumidores que ficam presos em robôs de atendimento sem conseguir resolver seus problemas.",
+   "Combate fraudes e golpes de falsas centrais de atendimento ao reforçar as regras de confirmação de identidade.",
+   "Evita o retrabalho e o desgaste do cliente ao proibir reinícios injustificados de chamados e cobrança repetida de informações."
+  ],
+  "contra": [
+   "Pode elevar custos operacionais para empresas que utilizam prioritariamente atendimento automatizado ao exigir equipes humanas de suporte.",
+   "O prazo de 90 dias pode ser curto para fornecedores e empresas menores adaptarem seus sistemas tecnológicos às novas exigências.",
+   "A necessidade de registrar demandas mesmo sem autenticação do usuário pode exigir controles adicionais para evitar sobrecarga nos canais."
+  ],
+  "fonte": "texto integral"
+ },
+ "2664816": {
+  "resumo": "O projeto proíbe e pune com multa o pagamento e o recebimento de vantagens financeiras por pessoas condenadas por crimes violentos em troca de relatos comerciais sobre seus delitos. Os valores obtidos indevidamente serão confiscados e destinados prioritariamente a indenizar as vítimas ou seus herdeiros. A proposta mantém liberada a apuração jornalística e a circulação de obras, restringindo apenas a remuneração direta ou indireta ao autor do crime.",
+  "mudancas": [
+   "Condenados por crimes com violência ou grave ameaça não podem receber dinheiro, cachês ou benefícios para relatar o crime até 5 anos após o cumprimento da pena.",
+   "Produtoras, empresas ou terceiros que pagarem por esses relatos, cientes da condenação definitiva, também cometem crime punível com multa.",
+   "Os valores pagos serão confiscados pela Justiça e usados preferencialmente para reparar danos causados às vítimas ou a seus sucessores.",
+   "Reportagens, filmes e livros continuam com circulação garantida, sendo autorizado apenas o ressarcimento de despesas comprovadas do entrevistado."
+  ],
+  "a_favor": [
+   "Impede que criminosos obtenham lucro financeiro e notoriedade comercial explorando a dor gerada por seus atos de violência.",
+   "Direciona os recursos obtidos para o pagamento de reparações civis pendentes em favor das vítimas e seus familiares.",
+   "Protege a liberdade jornalística e artística ao vetar expressamente a proibição ou a censura prévia da circulação das obras."
+  ],
+  "contra": [
+   "Pode gerar insegurança jurídica para veículos de imprensa e produtoras audiovisuais na apuração e cobertura de crimes de interesse público.",
+   "A imposição de restrições econômicas e penais até cinco anos após a extinção da pena pode ser questionada quanto aos limites de reabilitação do condenado.",
+   "Pode enfrentar dificuldades práticas de fiscalização para comprovar se repasses indiretos ou consultorias configuram vantagem econômica ilegal."
+  ],
+  "fonte": "texto integral"
+ },
+ "2664815": {
+  "resumo": "O projeto estabelece regras para avisar a mulher vítima de violência doméstica sobre a soltura ou saída temporária do agressor da prisão, preferencialmente de forma antecipada. A mulher poderá cadastrar canais seguros ou indicar uma pessoa de confiança para receber essa informação. A proposta também define que a liberação do detento não será impedida caso a vítima não confirme o recebimento do aviso.",
+  "mudancas": [
+   "A mulher poderá indicar e atualizar um canal seguro ou uma pessoa de confiança para receber avisos sobre a soltura do agressor.",
+   "A comunicação sobre a saída da prisão, inclusive temporária, deverá ocorrer antes da efetiva soltura, sempre que for possível.",
+   "O aviso à vítima informará a situação das medidas protetivas e os contatos de emergência, resguardando os dados pessoais dela.",
+   "A soltura do preso continuará sendo cumprida normalmente mesmo se a vítima não confirmar o recebimento da notificação."
+  ],
+  "a_favor": [
+   "Permite que a vítima tenha tempo para reorganizar sua rotina e reforçar sua proteção antes que o agressor seja colocado em liberdade.",
+   "Reduz o perigo ao evitar que a notificação chegue a telefones ou aparelhos que o próprio agressor tenha acesso.",
+   "Equilibra a segurança da mulher com os direitos do acusado, evitando prisões indevidas por atrasos burocráticos na comunicação."
+  ],
+  "contra": [
+   "Pode sobrecarregar o Poder Judiciário e os órgãos prisionais com novas exigências e prazos rápidos de notificação.",
+   "A regra de que a falta de confirmação da entrega não impede a soltura pode deixar mulheres sem aviso em caso de falhas na entrega da mensagem."
+  ],
+  "fonte": "texto integral"
+ },
+ "2664812": {
+  "resumo": "O projeto altera a Lei Maria da Penha para proibir e interromper o rastreamento da mulher e de seus dependentes por agressores em casos de violência doméstica. Ele permite a verificação técnica gratuita de carros e aparelhos para achar rastreadores e determina que empresas bloqueiem o acesso do agressor à localização em até duas horas. A restrição pode ser aplicada mesmo se o agressor for o proprietário do veículo ou o titular da conta.",
+  "mudancas": [
+   "A mulher pode ter seu carro ou equipamento vistoriado de forma técnica e gratuita para achar e desligar rastreadores ocultos.",
+   "Empresas de rastreamento, veículos conectados e serviços de localização devem bloquear o acesso do agressor aos dados em até duas horas após receber a ordem judicial.",
+   "O bloqueio deve ser feito mesmo se o agressor for o dono do veículo ou titular da conta, resguardando o uso do bem e funções de emergência pela vítima.",
+   "Empresas que operam serviços de localização no Brasil passam a ser obrigadas a manter um canal eletrônico permanente e gratuito para receber ordens judiciais."
+  ],
+  "a_favor": [
+   "Impede que o agressor descubra a rota de fuga, abrigos ou a nova residência da mulher e de seus dependentes.",
+   "Garante agilidade na proteção ao impor o prazo de duas horas para o corte do monitoramento, protegendo a vítima no trajeto pós-delegacia.",
+   "Facilita o pedido de socorro, permitindo que a medida seja concedida apenas com o relato dos fatos, sem exigir dados técnicos complexos da vítima."
+  ],
+  "contra": [
+   "O prazo limite de duas horas para bloquear acessos e guardar registros pode ser considerado de difícil cumprimento técnico ou operacional para algumas empresas.",
+   "Impõe a provedores e serviços de rastreamento o custo e a obrigação de manter canais eletrônicos permanentes e autenticados para ordens judiciais.",
+   "A suspensão de funções de conta ou veículo de propriedade exclusiva do investigado pode gerar debates sobre limites ao direito de propriedade antes do julgamento final."
+  ],
+  "fonte": "texto integral"
+ },
+ "2664810": {
+  "resumo": "O projeto de lei cria uma licença para que os trabalhadores possam se ausentar do serviço para acompanhar filhos menores ou dependentes com deficiência ou doenças em tratamentos de saúde. A proposta garante afastamento remunerado de 15 a 30 dias por ano, comprovado por atestado médico, sem desconto no salário ou perda de direitos. A medida também se estende aos empregados domésticos e proíbe discriminação contra quem tem responsabilidades familiares.",
+  "mudancas": [
+   "Trabalhadores ganham direito a até 15 dias de licença remunerada por ano para cuidar de filhos ou dependentes em tratamento, exames ou recuperação.",
+   "O limite da licença sobe para 30 dias remunerados para quem cuida sozinho ou em casos de dependentes com deficiência ou doença grave.",
+   "O atestado de acompanhamento passa a ser aceito formalmente para justificar as ausências, inclusive de forma fracionada em horas, sem exigir a exposição do diagnóstico.",
+   "Permite solicitar até 30 dias extras de licença sem remuneração após o fim do limite remunerado, garantindo o retorno ao mesmo cargo."
+  ],
+  "a_favor": [
+   "Evita que os profissionais tenham que escolher entre cuidar da saúde de seus dependentes e manter a renda e o emprego.",
+   "Reconhece que o cuidado médico vai além da consulta, cobrindo internações e o período de repouso em casa.",
+   "Ajuda a equilibrar a divisão de responsabilidades familiares entre pais e mães, combatendo a sobrecarga feminina no mercado de trabalho."
+  ],
+  "contra": [
+   "Gera novos custos financeiros para as empresas, que continuam responsáveis pelo pagamento dos salários durante os períodos de afastamento.",
+   "Pode trazer dificuldades de organização e gestão operacional para empregadores, especialmente pequenas empresas e empregadores domésticos.",
+   "Pode gerar receio entre os empregadores em relação à verificação da autenticidade dos atestados e ao risco de ausências frequentes."
+  ],
+  "fonte": "texto integral"
+ },
+ "2664809": {
+  "resumo": "O projeto de lei aumenta em um terço a pena para o crime de apologia de crime ou criminoso quando o conteúdo for divulgado na internet por meio de anúncios pagos ou impulsionamento. A proposta busca punir mais rigorosamente quem investe dinheiro para ampliar deliberadamente o alcance dessas mensagens. A medida passa a valer 30 dias após sua eventual publicação como lei.",
+  "mudancas": [
+   "Aumento de um terço na pena para quem contratar anúncios ou impulsionar conteúdos que exaltem crimes ou criminosos na internet.",
+   "Necessidade de a acusação comprovar a contratação paga e a intenção de ampliar o alcance da publicação para aplicar o aumento de pena.",
+   "Proteção ao autor original da mensagem caso o impulsionamento seja feito por outra pessoa sem a sua participação dolosa."
+  ],
+  "a_favor": [
+   "Responsabiliza com maior rigor quem utiliza poder financeiro para maximizar o impacto e a visibilidade de mensagens criminosas.",
+   "Reconhece que o impulsionamento pago envolve planejamento adicional e escolha deliberada de público-alvo.",
+   "Busca preservar a liberdade de expressão ao distinguir apologia de coberturas jornalísticas, obras artísticas e debates sobre mudanças na lei."
+  ],
+  "contra": [
+   "Possibilidade de discussões e dúvidas jurídicas na distinção entre debate de temas polêmicos e apologia em publicações impulsionadas.",
+   "Complexidade probatória para investigar e comprovar a autoria e o dolo financeiro em plataformas digitais.",
+   "Receio de que o aumento de pena cause insegurança ou receio de autocensura na contratação de publicidade legítima sobre temas sensíveis."
+  ],
+  "fonte": "texto integral"
+ },
+ "2664726": {
+  "resumo": "O projeto de lei permite que profissionais da química especializados em segurança do trabalho atuem com registro nos Conselhos Regionais de Química. A proposta também estabelece quais conselhos profissionais podem registrar engenheiros, arquitetos e químicos para essa especialização. Além disso, define que os técnicos de segurança do trabalho devem ter registro em conselhos de química ou de técnicos industriais.",
+  "mudancas": [
+   "Profissionais da química com especialização em Engenharia de Segurança do Trabalho passam a poder se registrar em Conselhos Regionais de Química para atuar.",
+   "Engenheiros, arquitetos e químicos passam a ter seus registros para a especialização distribuídos entre os conselhos de engenharia (CREA), arquitetura (CAU) ou química (CRQ).",
+   "Técnicos de Segurança do Trabalho passam a ter o exercício da profissão condicionado a registro nos Conselhos Regionais de Química (CRQ) ou nos Conselhos Regionais de Técnicos Industriais (CRT)."
+  ],
+  "a_favor": [
+   "Resolve a falta de previsão legal expressa sobre o registro desses profissionais da química em seu conselho profissional de origem.",
+   "Alinha a lei a decisões judiciais que determinam o registro de engenheiros da área química no sistema dos conselhos de química.",
+   "Busca garantir que a atuação e a fiscalização técnica considerem os conhecimentos específicos de cada formação acadêmica."
+  ],
+  "contra": [
+   "A distribuição do registro de uma mesma especialização por diferentes conselhos de classe pode gerar divergências sobre competências e fiscalização.",
+   "A proposta não detalha regras de transição para profissionais que já atuam no mercado com outros modelos de registro."
+  ],
+  "fonte": "texto integral"
+ },
+ "2664813": {
+  "resumo": "O projeto permite que pais, responsáveis legais ou familiares comprem automóveis com redução de impostos em seu próprio nome para atender pessoas com deficiência ou autismo que não dirigem. A regra exige que o veículo seja pago com recursos do próprio comprador e usado na mobilidade do beneficiário. A proposta também elimina a exigência de autorização judicial para que a família possa vender ou trocar o automóvel no futuro.",
+  "mudancas": [
+   "Permite que pais, tutores, cônjuges ou cuidadores comprem o veículo com benefício fiscal diretamente em seu próprio nome.",
+   "Dispensa a necessidade de autorização judicial para vender o carro adquirido nessas condições.",
+   "Proíbe o uso de recursos financeiros da pessoa com deficiência para formar patrimônio exclusivo em nome de terceiros.",
+   "Mantém a vinculação do benefício à pessoa com deficiência, impedindo que mais de um familiar compre veículos com desconto para o mesmo beneficiário."
+  ],
+  "a_favor": [
+   "Reduz a burocracia e evita a dependência de decisões judiciais demoradas quando a família precisa vender ou substituir o carro.",
+   "Garante a titularidade do patrimônio a quem efetivamente pagou pelo bem com recursos próprios ou endividamento.",
+   "Facilita a gestão financeira de famílias que enfrentam situações imprevistas, como desemprego ou queda de renda."
+  ],
+  "contra": [
+   "Pode enfraquecer os mecanismos tradicionais de proteção e controle patrimonial direto de menores ou pessoas sob curatela.",
+   "Aumenta a complexidade de fiscalização para verificar se os recursos usados foram exclusivamente do comprador e se o carro realmente atende ao beneficiário.",
+   "Pode elevar o risco de desvio de finalidade no uso do benefício tributário concedido pelo Estado."
+  ],
+  "fonte": "texto integral"
+ },
+ "2664602": {
+  "resumo": "A Medida Provisória altera as regras de divisão do dinheiro arrecadado pelas loterias de números no país. O texto amplia e detalha o repasse de verbas para diversas entidades esportivas nacionais. Além disso, passa a direcionar uma porcentagem desses recursos para a Embratur promover o turismo brasileiro no exterior.",
+  "mudancas": [
+   "Destina 0,83% de toda a arrecadação das loterias numéricas para a Embratur.",
+   "Fixa fatias específicas da arrecadação para entidades esportivas, incluindo CBC (0,62%), CBDE (0,34%), CBDU (0,23%), CBCP (0,11%), COB (2,24%) e CPB (1,26%).",
+   "Estabelece o percentual de 41,68% da arrecadação para o pagamento de prêmios e imposto de renda da premiação.",
+   "Reserva 19,13% dos recursos para custeio e manutenção da instituição que opera a loteria."
+  ],
+  "a_favor": [
+   "Garante fontes regulares de financiamento para organizações do esporte olímpico, paralímpico, escolar e universitário.",
+   "Cria um canal estável de recursos financeiros para fomentar a promoção internacional do turismo do Brasil pela Embratur.",
+   "Define com precisão as porcentagens que cada entidade esportiva deve receber diretamente da arrecadação."
+  ],
+  "contra": [
+   "A inclusão de nova destinação para o turismo diminui a fatia que poderia ser voltada a outras áreas públicas ou ao valor dos prêmios.",
+   "A vinculação de fatias fixas da arrecadação engessa o direcionamento do dinheiro das loterias pela administração pública.",
+   "O documento não estabelece metas, contrapartidas ou regras específicas de prestação de contas no texto da medida."
+  ],
+  "fonte": "texto integral"
  }
 }
