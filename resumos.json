@@ -2173,5 +2173,240 @@
    "Adia o ajuste fiscal das capitais que tiveram redução populacional ou elevação na renda estadual apurada pelo TCU."
   ],
   "fonte": "texto integral"
+ },
+ "2665900": {
+  "resumo": "O projeto cria um programa de incentivos fiscais e regras regulatórias para expandir e proteger as redes terrestres de transporte de dados de alta capacidade no país. O objetivo é evitar apagões de conectividade, aumentando rotas alternativas de fibra óptica em regiões dependentes de poucas prestadoras. A proposta também estabelece medidas para prevenir rompimentos de cabos em obras e agilizar o uso de faixas de rodovias e ferrovias.",
+  "mudancas": [
+   "Empresas e órgãos públicos responsáveis por obras e escavações em vias públicas deverão consultar um cadastro da Anatel para evitar rompimento de cabos de dados.",
+   "Quem causar o rompimento de redes subterrâneas sem a consulta e o aviso prévios responderá pelo pagamento dos danos materiais e custos do reparo.",
+   "Provedores de internet locais e regionais terão direito a contratar capacidade nessas rotas incentivadas sob regras e preços regulados pela Anatel.",
+   "Novas concessões e ampliações de rodovias federais deverão incluir dutos para a passagem compartilhada de cabos de telecomunicações."
+  ],
+  "a_favor": [
+   "Aumenta a segurança da internet no país, reduzindo o risco de cidades inteiras ficarem desconectadas por falhas em uma única rota de fibra.",
+   "Estimula a chegada de infraestrutura tecnológica e data centers em regiões fora dos grandes eixos metropolitanos.",
+   "Facilita e barateia a instalação de cabos ao permitir o uso compartilhado de rodovias, hidrovias e linhas de transmissão."
+  ],
+  "contra": [
+   "Gera renúncia fiscal para os cofres públicos por meio de isenções e suspensão de tributos para as empresas do setor.",
+   "Exclui expressamente as microempresas e empresas de pequeno porte optantes pelo Simples Nacional dos incentivos do regime.",
+   "Impõe novas exigências burocráticas e prazos para responsáveis por obras e concessionárias de transporte na liberação e no cuidado com as faixas de domínio."
+  ],
+  "fonte": "texto integral"
+ },
+ "2665854": {
+  "resumo": "O projeto cria regras para proteger a maternidade de candidatas e integrantes de polícias, corpos de bombeiros e guardas municipais. A proposta assegura que a gestação, o parto e a licença-maternidade não causem prejuízos no ingresso, na remuneração, na contagem de tempo de serviço ou na promoção da carreira. Além disso, estende garantias equivalentes a pais adotantes ou responsáveis legais exclusivos.",
+  "mudancas": [
+   "Garante a remarcação de testes de aptidão física e etapas incompatíveis em concursos ou cursos para data após a licença ou puerpério.",
+   "Permite concluir curso de formação ou promoção na turma seguinte, mantendo a classificação, antiguidade e data de promoção da turma original.",
+   "Proíbe eliminar, considerar inapta ou reduzir a nota de avaliação de desempenho da servidora por motivo de gestação ou afastamento parental.",
+   "Estende as proteções aos servidores que adotarem, ficarem viúvos ou forem os únicos responsáveis legais pela criança."
+  ],
+  "a_favor": [
+   "Impede que a maternidade resulte em prejuízos funcionais, estagnação salarial ou atrasos na progressão da carreira.",
+   "Evita a necessidade de judicialização para garantir direitos já reconhecidos por tribunais e pelo Supremo Tribunal Federal.",
+   "Promove maior igualdade e permanência de mulheres nos quadros das forças de segurança pública estaduais e municipais."
+  ],
+  "contra": [
+   "Pode impor desafios logísticos e operacionais aos órgãos de segurança na remarcação de testes e na gestão de vagas em cursos de formação.",
+   "Pode gerar impacto financeiro imprevisto aos estados e municípios pelo pagamento retroativo de diferenças salariais de promoções.",
+   "Não abrange as servidoras de corporações federais, mantendo disparidades regulatórias entre diferentes esferas da segurança pública."
+  ],
+  "fonte": "texto integral"
+ },
+ "2665826": {
+  "resumo": "O projeto de lei altera a divisão do dinheiro arrecadado com as loterias federais. A proposta diminui o percentual repassado à seguridade social para aumentar o valor destinado à premiação dos apostadores e ao imposto de renda sobre os prêmios.",
+  "mudancas": [
+   "Aumenta a fatia da arrecadação das loterias reservada para pagar prêmios e imposto de renda.",
+   "Reduz a porcentagem dos recursos das loterias que é repassada para a seguridade social.",
+   "Passa a valer a partir do primeiro dia do ano financeiro seguinte à sua publicação."
+  ],
+  "a_favor": [
+   "Torna as loterias oficiais mais atrativas e competitivas com prêmios maiores para os apostadores.",
+   "Estimula a participação do público e ajuda a manter a arrecadação geral das loterias.",
+   "Contribui para sustentar a arrecadação diante de novas vinculações para segurança pública e sistema penitenciário."
+  ],
+  "contra": [
+   "Reduz o montante de recursos diretamente transferidos para o financiamento da seguridade social.",
+   "Prioriza a premiação de jogos em detrimento do repasse para áreas sociais essenciais.",
+   "Pode incentivar apostas ao buscar aumentar a atratividade dos jogos de azar."
+  ],
+  "fonte": "texto integral"
+ },
+ "2665807": {
+  "resumo": "O projeto altera o Código de Defesa do Consumidor para estabelecer regras e garantias no bloqueio ou encerramento de contas que contenham conteúdos e serviços digitais pagos. A proposta exige comunicação prévia, direito de defesa com análise humana e possibilidade de reembolso caso o usuário perca o acesso a itens adquiridos. Além disso, determina prazos mínimos de aviso prévio e opções de compensação caso a empresa decida remover produtos digitais vendidos.",
+  "mudancas": [
+   "Proíbe suspender ou encerrar contas com conteúdo pago sem justificativa detalhada, direito de defesa com revisão por pessoa humana e restituição dos valores não ligados à infração.",
+   "Obriga as plataformas a devolverem a conta e os conteúdos pagos sem cobrança adicional se for comprovada invasão por terceiros.",
+   "Exige aviso prévio de pelo menos 180 dias e reembolso ou alternativa de uso caso a empresa decida retirar do ar um conteúdo digital pago.",
+   "Permite bloqueio imediato apenas em situações de risco iminente à segurança ou ordem judicial, devendo a empresa explicar o motivo e permitir a defesa logo em seguida."
+  ],
+  "a_favor": [
+   "Evita que consumidores percam arbitrariamente o acesso a jogos, filmes, livros e itens virtuais pelos quais já pagaram.",
+   "Assegura o direito à ampla defesa e à revisão humana, reduzindo punições indevidas causadas por sistemas automatizados.",
+   "Garante a recuperação da biblioteca digital de usuários que forem vítimas de invasões e golpes cibernéticos."
+  ],
+  "contra": [
+   "Pode sobrecarregar os fornecedores digitais com custos operacionais ao exigir revisão por pessoa física em todas as contestações.",
+   "O prazo de 180 dias e as exigências de reembolso podem dificultar a gestão de contratos e a desativação de serviços antigos ou obsoletos.",
+   "Pode limitar a agilidade das plataformas para conter trapaças, fraudes e violações de regras em jogos e ambientes online."
+  ],
+  "fonte": "texto integral"
+ },
+ "2665775": {
+  "resumo": "O projeto de lei torna obrigatório o acolhimento presencial, humanizado e com prioridade para pessoas idosas em todos os serviços de saúde públicos e privados. Ele proíbe que o acesso inicial ocorra exclusivamente por meios digitais, como totens ou aplicativos, exigindo atendimento humano desde a chegada. A proposta também prevê orientações claras por escrito, assentos adequados na espera e atenção a sinais de violência ou isolamento social.",
+  "mudancas": [
+   "Fica proibido exigir apenas autoatendimento digital, totens ou aplicativos no primeiro contato do idoso com o serviço de saúde.",
+   "Os estabelecimentos devem garantir atendimento presencial com escuta qualificada e avaliação de riscos clínicos e de quedas.",
+   "Orientações sobre receitas, exames e fluxos de atendimento devem ser passadas de forma acessível e, sempre que necessário, por escrito.",
+   "As unidades passam a ser obrigadas a oferecer espaço físico seguro, acessível e com assentos adequados durante todo o tempo de espera."
+  ],
+  "a_favor": [
+   "Elimina barreiras tecnológicas que dificultam o atendimento de pessoas idosas que não têm familiaridade com totens e aplicativos.",
+   "Facilita a identificação precoce de casos de abandono, violência familiar ou vulnerabilidade social por meio da rede de saúde.",
+   "Garante um atendimento mais seguro e compreensível, reduzindo dúvidas sobre remédios e encaminhamentos médicos."
+  ],
+  "contra": [
+   "Demanda a reorganização de fluxos e capacitação contínua das equipes de saúde sem a criação de novos cargos ou verbas específicas.",
+   "Pode gerar dificuldades operacionais para unidades de saúde que já enfrentam limitações de espaço físico e de pessoal.",
+   "Sujeita gestores e estabelecimentos a sanções e penalidades pelo descumprimento das regras de acolhimento."
+  ],
+  "fonte": "texto integral"
+ },
+ "2665769": {
+  "resumo": "O projeto prevê a inclusão dos temas de felicidade e fraternidade nos currículos das escolas de ensino fundamental e médio. Esses conteúdos deverão ser trabalhados de forma integrada às matérias já existentes, sem a criação de uma nova disciplina ou acréscimo de aulas. O objetivo é incentivar o bem-estar, o diálogo, a cooperação e a empatia no ambiente escolar.",
+  "mudancas": [
+   "Escolas de ensino fundamental e médio deverão abordar a educação para a felicidade e fraternidade no dia a dia das aulas.",
+   "Não haverá criação de uma matéria específica nem aumento da carga horária dos estudantes.",
+   "As atividades escolares deverão respeitar a liberdade de crença, o pluralismo de ideias e a diversidade cultural.",
+   "As redes de ensino terão um prazo de 180 dias após a publicação da lei para se adaptarem."
+  ],
+  "a_favor": [
+   "Promove o desenvolvimento integral e o bem-estar dos estudantes, incentivando a empatia, a solidariedade e a convivência democrática.",
+   "Preserva a autonomia pedagógica das escolas ao permitir que o tema seja adaptado à realidade de cada comunidade.",
+   "Evita sobrecarregar o currículo por não exigir a criação de uma matéria isolada."
+  ],
+  "contra": [
+   "Críticos manifestam preocupação com o risco de fragmentação do currículo escolar ao acrescentar novas temáticas transversais.",
+   "Receio de que a inclusão de temas como felicidade e fraternidade possa gerar imposição de conteúdos ou direcionamentos na grade de ensino."
+  ],
+  "fonte": "texto integral"
+ },
+ "2665765": {
+  "resumo": "O projeto proíbe que órgãos públicos substituam totalmente o atendimento e as decisões humanas por sistemas de inteligência artificial ou automação. Ele estabelece que a tecnologia deve ter papel apenas auxiliar, assegurando que o cidadão sempre tenha a opção de ser atendido por uma pessoa. Além disso, garante a manutenção de locais de atendimento presencial e o direito de contestar decisões feitas por robôs.",
+  "mudancas": [
+   "Garante ao cidadão o direito de ser atendido por um funcionário humano e de ter decisões automatizadas revisadas por uma pessoa real.",
+   "Obriga a administração pública a manter canais físicos de atendimento presencial, protegendo idosos e pessoas com dificuldades digitais.",
+   "Determina que o usuário seja informado de forma clara sempre que estiver interagindo com inteligência artificial ou robôs.",
+   "Exige que o histórico e os dados já informados sejam mantidos quando a pessoa for transferida do atendimento automático para o humano."
+  ],
+  "a_favor": [
+   "Protege populações vulneráveis e sem acesso à internet contra a exclusão digital e o fim do atendimento nos balcões físicos.",
+   "Previne erros e injustiças causados por falhas, vieses algorítmicos ou falta de empatia de sistemas automatizados em decisões sobre direitos do cidadão.",
+   "Impede que gestores públicos fujam de suas responsabilidades culpando os algoritmos ou as empresas fornecedoras de tecnologia."
+  ],
+  "contra": [
+   "Pode desacelerar a modernização tecnológica e limitar os ganhos de agilidade e eficiência que a automação plena poderia trazer ao setor público.",
+   "Tende a aumentar os custos do Estado com a obrigação de manter estruturas físicas e equipes humanas para tarefas que poderiam ser automatizadas.",
+   "Pode gerar receio e insegurança jurídica entre gestores públicos ao implementar novas tecnologias devido ao risco de punições funcionais."
+  ],
+  "fonte": "texto integral"
+ },
+ "2665442": {
+  "resumo": "A proposta altera a Constituição para tornar obrigatório o ensino técnico e profissionalizante integrado ao ensino médio nas escolas públicas de todo o país. A intenção é fazer com que os estudantes concluam a educação básica já com uma qualificação voltada para o mercado de trabalho. Essa modalidade integrada deverá ser oferecida de maneira totalmente gratuita pelas redes públicas.",
+  "mudancas": [
+   "O ensino médio na rede pública passa a ser obrigatoriamente integrado a cursos técnicos e profissionais.",
+   "A oferta dessa formação profissionalizante integrada será gratuita para todos os estudantes da rede pública.",
+   "A garantia de formação técnica e profissional no ensino médio passa a ser um princípio constitucional da educação."
+  ],
+  "a_favor": [
+   "Pode aumentar a qualificação e a empregabilidade dos jovens ao conectá-los com o mercado de trabalho.",
+   "Ajuda a combater o abandono escolar e melhora o rendimento geral nas disciplinas acadêmicas.",
+   "Aproxima a educação brasileira de modelos adotados em países como Alemanha, França e Coreia do Sul."
+  ],
+  "contra": [
+   "O texto da proposta e a sua justificativa não apresentam argumentos contrários à medida."
+  ],
+  "fonte": "texto integral"
+ },
+ "2665772": {
+  "resumo": "O projeto permite o parcelamento em até 10 anos do ITCMD, que é o imposto cobrado sobre heranças, nos casos em que a maior parte do patrimônio for de bens de difícil venda e faltar dinheiro imediato para o pagamento à vista. A proposta também define as regras e os deveres do inventariante na administração e quitação desse tributo durante a partilha. O imposto continua integralmente devido aos Estados, sendo corrigido com juros e atualização monetária.",
+  "mudancas": [
+   "Possibilidade de parcelar o imposto sobre herança em até 120 meses quando mais da metade do quinhão for de imóveis ou empresas e faltar liquidez financeira.",
+   "Autorização para que o valor das parcelas acompanhe a renda gerada pelo bem recebido, como valores de aluguéis ou colheitas.",
+   "Permissão para que o próprio imóvel ou bem herdado sirva como garantia do parcelamento sem travar a finalização da partilha.",
+   "Definição legal das obrigações do inventariante, que passa a responder solidariamente perante o Fisco em caso de omissão ou irregularidade na condução do processo."
+  ],
+  "a_favor": [
+   "Evita que herdeiros precisem vender imóveis familiares ou bens produtivos com urgência apenas para conseguir pagar o imposto.",
+   "Reduz o endividamento e a inadimplência ao criar uma alternativa viável para quem recebe bens sem dispor de dinheiro em conta.",
+   "Garante a arrecadação estadual sem conceder renúncia fiscal, já que incidem juros e atualização monetária sobre o saldo devedor."
+  ],
+  "contra": [
+   "Pode adiar a entrada imediata de receitas tributárias nos cofres dos Estados ao diluir o recolhimento por até uma década.",
+   "Aumenta a responsabilidade formal e os riscos jurídicos e tributários para quem atua como inventariante.",
+   "O longo prazo de quitação pode deixar o patrimônio e os herdeiros vinculados a encargos financeiros e garantias por até dez anos."
+  ],
+  "fonte": "texto integral"
+ },
+ "2665704": {
+  "resumo": "O projeto estabelece que candidatas legitimamente eleitas ou suplentes não percam seus mandatos quando o partido cometer fraude à cota de gênero, desde que não tenham participado da irregularidade. A punição com cassação e inelegibilidade passa a focar nos candidatos homens da chapa, nas candidaturas femininas fictícias e nos responsáveis pela fraude. A proposta também define regras para preservar votos da agremiação suficientes para manter as vagas conquistadas de forma legítima por essas mulheres.",
+  "mudancas": [
+   "Preservação do mandato e da posição de suplência de candidatas mulheres que fizeram campanha real e não participaram da fraude.",
+   "Cassação direcionada aos candidatos homens da chapa, às candidaturas femininas fantasmas e aos envolvidos diretos no esquema de fraude.",
+   "Conversão dos votos das candidaturas cassadas em votos de legenda, servindo estritamente para manter as cadeiras das candidatas legítimas sem alterar o quociente eleitoral.",
+   "Proibição de usar os votos convertidos para ampliar vagas do partido ou aumentar o acesso a recursos do Fundo Partidário, Fundo Eleitoral e tempo de propaganda."
+  ],
+  "a_favor": [
+   "Impede que mulheres eleitas legitimamente sejam punidas e percam seus mandatos por condutas ilícitas praticadas exclusivamente por terceiros.",
+   "Cumpre o objetivo real da ação afirmativa ao proteger e manter a representação política feminina conquistada nas urnas.",
+   "Mantém a punição severa e a inelegibilidade para os autores da fraude sem anular indiscriminadamente toda a manifestação da vontade popular."
+  ],
+  "contra": [
+   "Diverge da jurisprudência consolidada do STF e do TSE, que prevê a anulação completa da chapa e de todos os votos quando há fraude à cota.",
+   "Gera tensão com as regras tradicionais do sistema proporcional ao validar mandatos oriundos de uma chapa que descumpriu os requisitos legais de formação.",
+   "Pode ser questionada sob o argumento de que a conversão de votos em votos de legenda atenua as consequências coletivas impostas ao partido infrator."
+  ],
+  "fonte": "texto integral"
+ },
+ "2665702": {
+  "resumo": "O projeto de lei determina que as bancadas de deputados e senadores dos estados reservem pelo menos uma emenda e no mínimo 5% dos seus recursos para ações voltadas a mulheres, igualdade racial, direitos humanos ou povos indígenas. Além disso, a proposta inclui formalmente a atenção aos povos indígenas na lista de políticas prioritárias do orçamento federal. O objetivo é assegurar verbas para obras e programas estruturantes que atendam diretamente a esses grupos.",
+  "mudancas": [
+   "Obriga cada bancada estadual a destinar ao menos uma emenda, de no mínimo 5% do valor total da bancada, para políticas de mulheres, igualdade racial, direitos humanos ou povos indígenas.",
+   "Inclui os povos indígenas entre as áreas prioritárias da Lei Complementar nº 210/2024.",
+   "Exige que ministérios e órgãos federais publiquem com antecedência uma lista de projetos viáveis que possam receber esses recursos em cada estado.",
+   "Dispensa a bancada dessa obrigação caso os órgãos não publiquem a lista no prazo ou declarem que não existem projetos aptos no estado."
+  ],
+  "a_favor": [
+   "Corrige a baixa destinação histórica de recursos para essas áreas, que receberam apenas 0,34% das emendas de bancada nos últimos anos.",
+   "Mantém a autonomia da bancada para escolher qual das quatro causas e quais projetos melhor atendem às necessidades do seu estado.",
+   "Ajuda a financiar obras e equipamentos duradouros, como Casas da Mulher Brasileira, casas-abrigo e saneamento para aldeias indígenas."
+  ],
+  "contra": [
+   "Diminui a flexibilidade dos parlamentares da bancada para decidir livremente a destinação de 100% dos recursos em outras áreas de interesse estadual.",
+   "Cria uma restrição obrigatória sobre as emendas de bancada que não é exigida para os gastos discricionários do Poder Executivo.",
+   "Torna a execução dos recursos dependente da capacidade dos órgãos do governo federal de aprovar e listar projetos a tempo."
+  ],
+  "fonte": "texto integral"
+ },
+ "2665687": {
+  "resumo": "O projeto autoriza o governo federal a criar um programa para incentivar órgãos públicos a utilizarem e valorizarem o patrimônio da União, como imóveis desocupados ou abandonados. As entidades que cumprirem metas contratuais e arrecadarem dinheiro extra poderão reinvestir a maior parte desses recursos na melhoria de sua própria estrutura. A proposta também retira esses investimentos específicos dos limites e travamentos das regras fiscais.",
+  "mudancas": [
+   "Estimula órgãos federais a alugarem, venderem ou concederem imóveis parados ou subutilizados para gerar receitas próprias.",
+   "Destina a maior parte do dinheiro novo arrecadado diretamente para obras, compras de equipamentos e infraestrutura do próprio órgão gerador.",
+   "Reserva até 20% das receitas adicionais para o Tesouro Nacional, ajudando no resultado das contas do governo.",
+   "Impede que os investimentos bancados por esse dinheiro extra sofram bloqueios de orçamento ou fiquem limitados pelas travas do regime fiscal."
+  ],
+  "a_favor": [
+   "Incentiva a recuperação e o uso econômico de cerca de 10 mil imóveis federais hoje desocupados ou deteriorados.",
+   "Dá autonomia e estímulo financeiro aos gestores para aumentarem a arrecadação e investirem em suas próprias instituições.",
+   "Garante disciplina ao proibir o uso dessa renda extra em gastos do dia a dia e repassar uma parcela para reforçar as contas da União."
+  ],
+  "contra": [
+   "Cria novas exceções às travas da Lei de Responsabilidade Fiscal e aos limites do Regime Fiscal Sustentável.",
+   "Envolve riscos de governança e questionamentos dos órgãos de fiscalização sobre a segurança jurídica dos contratos e a avaliação dos bens.",
+   "A retenção de até 20% da receita arrecadada pelo Tesouro Nacional retira parte dos ganhos que os órgãos poderiam reinvestir localmente."
+  ],
+  "fonte": "texto integral"
  }
 }
