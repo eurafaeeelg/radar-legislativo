@@ -2620,5 +2620,183 @@
    "O split payment visava diminuir a inadimplência fiscal ao garantir a entrada direta do imposto aos cofres públicos."
   ],
   "fonte": "texto integral"
+ },
+ "2667627": {
+  "resumo": "O projeto cria o Marco Legal da Emergência Climática e institui o Sistema Único de Segurança Climática para coordenar ações entre União, estados e municípios. A proposta estabelece regras para agir de forma preventiva antes da ocorrência de desastres climáticos e define critérios específicos para contratações públicas, planejamento das cidades e proteção financeira contra riscos. Além disso, o texto tipifica infrações administrativas e estipula penalidades para o descumprimento de normas de segurança climática.",
+  "mudancas": [
+   "Possibilidade de contratação pública emergencial preventiva para conter riscos antes da ocorrência do desastre climático.",
+   "Obrigatoriedade de inclusão de mapeamento de riscos climáticos e diretrizes de adaptação nos planos diretores e normas urbanísticas municipais.",
+   "Inclusão obrigatória de medidas de resgate, atendimento e abrigo compartilhado para animais de estimação e de criação em planos de evacuação.",
+   "Aplicação de sanções administrativas, como embargos de obras e multas que vão de R$ 5.000,00 até R$ 50.000.000,00, a infratores de determinações climáticas."
+  ],
+  "a_favor": [
+   "Permite ao poder público agir de maneira antecipada e preventiva com base científica, evitando a perda de vidas e de patrimônio antes que a tragédia aconteça.",
+   "Prioriza o atendimento a populações em áreas de alta vulnerabilidade social e garante apoio técnico e financeiro aos municípios mais expostos.",
+   "Integra as políticas públicas de meio ambiente, defesa civil, saúde e habitação sob um único sistema nacional coordenado."
+  ],
+  "contra": [
+   "A possibilidade de contratações por dispensa de licitação antes da ocorrência dos eventos pode gerar receio de sobrepreço ou redução do controle sobre os gastos públicos.",
+   "O estabelecimento de novas restrições urbanísticas e de uso do solo pode limitar atividades produtivas e demandar processos complexos de adequação para as cidades.",
+   "A imposição de novas exigências técnicas e o risco de multas elevadas podem sobrecarregar administrações municipais menores ou encarecer empreendimentos de infraestrutura."
+  ],
+  "fonte": "texto integral"
+ },
+ "2667626": {
+  "resumo": "O projeto permite que os estudantes atendidos pelo Programa Pé-de-Meia escolham em qual instituição financeira, banco ou cooperativa preferem receber o benefício. Para participar, as instituições devem ser credenciadas pelo Ministério da Educação e cumprir regras voltadas ao público jovem e à educação financeira. Quem não fizer a escolha continuará recebendo pela instituição financeira padrão do programa.",
+  "mudancas": [
+   "O estudante ou seu representante legal passa a ter a liberdade de escolher o banco ou instituição de pagamento para receber o incentivo.",
+   "Bancos públicos ou privados, cooperativas de crédito e instituições de pagamento poderão operar o programa após credenciamento pelo MEC.",
+   "As instituições participantes deverão oferecer ações de educação financeira e opções de investimentos seguros, como o Tesouro Educa+.",
+   "A instituição administradora original continua atendendo de forma padrão os alunos que não escolherem outro agente financeiro."
+  ],
+  "a_favor": [
+   "Amplia a liberdade de escolha do estudante e facilita o acesso por meio de aplicativos e serviços voltados aos jovens.",
+   "Estimula a educação financeira com ferramentas de controle de gastos, planejamento e metas de poupança.",
+   "Garante a continuidade do atendimento mantendo um agente financeiro padrão caso o estudante não escolha outra instituição."
+  ],
+  "contra": [
+   "O documento não registra críticas por se tratar da justificativa do autor, mas aborda a preocupação em torno do papel dos bancos públicos na operação de benefícios sociais.",
+   "Há a necessidade de coibir práticas que possam induzir, obstruir ou direcionar indevidamente a decisão do estudante na escolha da instituição financeira."
+  ],
+  "fonte": "texto integral"
+ },
+ "2667624": {
+  "resumo": "O projeto cria a Política Nacional de Incentivo ao Cultivo e Manejo Sustentável da Macaúba e de outras palmeiras oleaginosas nativas brasileiras. A proposta visa estruturar a cadeia produtiva dessas espécies, com foco na geração de renda para a agricultura familiar e povos tradicionais em setores como alimentos e biocombustíveis. O texto também proíbe apoiar projetos que desmatem vegetação nativa e prioriza práticas agroecológicas.",
+  "mudancas": [
+   "Criação de programas de crédito rural, capacitação e assistência técnica específicos para a cadeia da macaúba e outras palmeiras nativas.",
+   "Inclusão de produtos dessas palmeiras nas compras governamentais de alimentos, combustíveis e outros insumos.",
+   "Incentivo financeiro para cooperativas e associações locais montarem unidades próprias de beneficiamento e processamento.",
+   "Proibição expressa de apoio público a cultivos que causem derrubada de vegetação nativa ou degradação ambiental."
+  ],
+  "a_favor": [
+   "Gera alternativas de renda e autonomia para comunidades tradicionais e agricultores familiares por meio da bioeconomia.",
+   "Estimula o fornecimento sustentável de matérias-primas para energias renováveis e indústrias sem incentivar o desmatamento.",
+   "Ajuda a recuperar áreas degradadas respeitando a vocação ecológica dos biomas locais."
+  ],
+  "contra": [
+   "A exigência de regras rígidas de rastreabilidade e conformidade socioambiental pode burocratizar o acesso a incentivos.",
+   "A proibição de apoiar lavouras comerciais que convertam vegetação pode desestimular grandes investimentos privados em escala agroindustrial.",
+   "A efetivação de incentivos e créditos fica dependente de disponibilidade orçamentária governamental e regulamentações futuras."
+  ],
+  "fonte": "texto integral"
+ },
+ "2667618": {
+  "resumo": "O projeto estabelece regras claras sobre quando começa a contar e como pode ser prorrogado o prazo para o juiz dar a sentença em processos civis e criminais. A proposta permite prorrogar o prazo apenas uma vez e em casos de grande complexidade, exigindo justificativa formal e aviso à corregedoria. Também determina que a demora do juiz não anula o processo, mas pode levar à apuração disciplinar por excesso de prazo.",
+  "mudancas": [
+   "Define datas fixas para o início da contagem do prazo da sentença (término de audiência, entrega das alegações finais ou envio dos autos ao juiz).",
+   "Permite prorrogar o prazo de julgamento uma única vez (até 30 dias no cível e até 10 dias no penal) mediante justificativa técnica, comunicando a corregedoria em até 2 dias úteis.",
+   "Obriga o juiz a reavaliar a necessidade da prisão de réus detidos caso decida prorrogar o prazo para sentenciar no processo penal.",
+   "Determina que o atraso na entrega da sentença não anula o julgamento nem afasta o juiz da causa, mas permite a apuração de infração funcional."
+  ],
+  "a_favor": [
+   "Aumenta a transparência e a celeridade da Justiça ao impedir que processos fiquem parados indefinidamente após o fim da coleta de provas.",
+   "Inibe atrasos baseados em desculpas genéricas de excesso de trabalho, exigindo motivos técnicos e fiscalização da corregedoria.",
+   "Reforça garantias para acusados presos ao impor a revisão obrigatória da manutenção da prisão quando a sentença atrasar."
+  ],
+  "contra": [
+   "Críticos podem apontar que manter a validade da sentença mesmo após o estouro do prazo enfraquece a eficácia prática da exigência de rapidez.",
+   "A exigência de decisões detalhadas e comunicações formais para prorrogar prazos pode gerar mais burocracia para os juizados.",
+   "Pode desconsiderar a sobrecarga estrutural de trabalho de determinadas varas ao proibir o acúmulo de serviço como justificativa para o adiamento."
+  ],
+  "fonte": "texto integral"
+ },
+ "2667617": {
+  "resumo": "O projeto cria a aposentadoria sacerdotal no Instituto Nacional do Seguro Social (INSS) voltada a ministros religiosos e membros de ordens religiosas. A proposta estabelece que esses religiosos poderão se aposentar após comprovar carência e 25 anos de dedicação permanente às atividades e cultos da sua fé. Além disso, permite o acesso a esse benefício mesmo que a pessoa esteja vinculada a outro regime de previdência civil ou militar.",
+  "mudancas": [
+   "Cria a aposentadoria sacerdotal após 25 anos de dedicação permanente e comprovada ao ministério religioso.",
+   "Exige que a atuação religiosa seja contínua, não podendo ser considerada a atividade ocasional ou intermitente.",
+   "Permite que o tempo seja comprovado diretamente pelo segurado ou por declaração da instituição religiosa regularizada.",
+   "Garante o direito ao benefício mesmo que o ministro já participe de outro regime oficial de previdência (civil ou militar) ou exerça outra atividade."
+  ],
+  "a_favor": [
+   "Compensa a ausência de direitos trabalhistas formais da categoria, como férias, descanso semanal e salário fixo, já que a atuação é mantida por ajuda de custo.",
+   "Reconhece a relevância do trabalho de apoio comunitário e espiritual oferecido pelos religiosos à população, inclusive em presídios e hospitais.",
+   "Ampara religiosos que precisam exercer uma segunda profissão e acabam contribuindo em duplicidade para os sistemas de previdência."
+  ],
+  "contra": [
+   "Pode ser criticado por criar um tratamento previdenciário diferenciado com requisito de 25 anos de atividade, em contraste com as regras gerais exigidas de outros trabalhadores.",
+   "A possibilidade de cumulação ou vinculação a outros regimes de previdência social, inclusive para inativos, pode gerar questionamentos sobre o equilíbrio do sistema.",
+   "A aceitação de declarações emitidas pelas próprias instituições religiosas como prova de tempo de serviço pode levantar dúvidas sobre a padronização e o controle dessa comprovação."
+  ],
+  "fonte": "texto integral"
+ },
+ "2667616": {
+  "resumo": "O projeto obriga os sites e aplicativos de apostas a exibirem com clareza a chance estimada de perda em cada aposta antes da sua confirmação. Essa informação percentual deve ter o mesmo destaque visual dado aos possíveis ganhos. O objetivo é dar mais transparência aos riscos financeiros envolvidos no jogo.",
+  "mudancas": [
+   "As plataformas de apostas deverão mostrar em porcentagem o risco estimado de perda ao lado das cotações de ganho.",
+   "Fica proibido esconder o aviso de risco em letras pequenas, com cores de baixo contraste ou dentro de links e abas secundárias.",
+   "O alerta sobre o risco de perda precisará ficar visível na tela até o momento em que a aposta for confirmada.",
+   "As empresas terão 180 dias após a definição das regras pelo governo para atualizar seus sistemas e aplicativos."
+  ],
+  "a_favor": [
+   "Garante que o apostador veja o risco real de perder com a mesma facilidade com que visualiza o possível ganho.",
+   "Combate técnicas de design digital usadas pelas plataformas para esconder ou minimizar os riscos do jogo.",
+   "Ajuda os consumidores a tomarem decisões financeiras mais conscientes e responsáveis antes de apostar."
+  ],
+  "contra": [
+   "Pode sobrecarregar a tela dos aplicativos com excesso de informações numéricas durante a aposta.",
+   "A probabilidade matemática calculada a partir das cotações pode ser mal interpretada pelo usuário como uma certeza do resultado.",
+   "Impõe novos custos de desenvolvimento e adaptação técnica aos sistemas das plataformas de apostas."
+  ],
+  "fonte": "texto integral"
+ },
+ "2667615": {
+  "resumo": "O projeto amplia o alcance das medidas protetivas de urgência da Lei Maria da Penha para casos de violência contra a mulher motivada por gênero que ocorram fora do ambiente doméstico ou familiar. A proposta busca dar segurança jurídica transformando em lei o entendimento já adotado pelo Supremo Tribunal Federal.",
+  "mudancas": [
+   "Permite que medidas protetivas sejam concedidas mesmo que a agressão ou perseguição não ocorra dentro de casa e sem necessidade de vínculo prévio com o agressor.",
+   "Garante que pedidos de socorro urgente sejam avaliados de imediato pelo juiz que os receber, mesmo que ele precise repassar o processo para outra vara depois.",
+   "Reforça que a concessão de medidas protetivas pode ocorrer sem a exigência de boletim de ocorrência ou de inquérito policial aberto.",
+   "Estabelece que o descumprimento de medida protetiva continua sendo crime punível mesmo nesses novos casos fora do lar."
+  ],
+  "a_favor": [
+   "Dá mais rapidez e segurança jurídica na proteção de mulheres contra violências de gênero cometidas no trabalho, na política ou em outros espaços públicos.",
+   "Evita que atrasos burocráticos deixem a vítima desprotegida diante de situações de risco imediato à integridade física ou psicológica.",
+   "Adequa o texto legal às decisões recentes do Supremo Tribunal Federal e do Superior Tribunal de Justiça."
+  ],
+  "contra": [
+   "Pode trazer dúvidas operacionais para o Judiciário ao manter o julgamento desses casos nas varas comuns e eleitorais em vez de concentrá-los nas varas especializadas de violência doméstica.",
+   "Não estende todo o rigor do processo criminal da Lei Maria da Penha aos novos casos, mantendo aberta a aplicação de regras penais mais brandas para agressões fora do ambiente doméstico."
+  ],
+  "fonte": "texto integral"
+ },
+ "2667614": {
+  "resumo": "O projeto altera a Lei Geral dos Concursos Públicos para exigir que as provas cobrem apenas conteúdos diretamente relacionados às funções do cargo e descritos com clareza no edital. A proposta determina que os órgãos organizadores forneçam acesso digital e gratuito às fontes oficiais usadas na elaboração das questões específicas. Também prevê a anulação de questões que abordem temas fora do edital ou sem vínculo com as atividades do trabalho.",
+  "mudancas": [
+   "Obriga os editais a indicarem com precisão o conteúdo e as fontes oficiais que servirão de base para as questões de conhecimentos específicos.",
+   "Garante aos candidatos o acesso gratuito e online às leis, regulamentos e manuais oficiais usados na prova, desde o edital até o dia do exame.",
+   "Proíbe a cobrança de conteúdos estranhos ao edital ou sem relação direta e razoável com as atribuições do cargo pretendido.",
+   "Prevê a anulação de questões que descumpram essas regras e concede prazo razoável de preparação caso ocorram alterações substanciais na legislação prevista."
+  ],
+  "a_favor": [
+   "Protege os candidatos contra surpresas no conteúdo das provas e confere maior previsibilidade e segurança jurídica aos concursos.",
+   "Democratiza o acesso às seleções ao permitir que candidatos sem recursos para cursos preparatórios tenham acesso gratuito às fontes oficiais de estudo.",
+   "Não cria despesas extras para os cofres públicos, pois utiliza canais eletrônicos já existentes sem exigir a criação de apostilas ou aulas pelo Estado."
+  ],
+  "contra": [
+   "Pode limitar a flexibilidade das bancas examinadoras na elaboração e na diversificação do formato das questões avaliativas.",
+   "Pode elevar a quantidade de recursos administrativos e ações judiciais questionando a pertinência de questões com as atribuições do cargo.",
+   "Impõe exigências operacionais contínuas aos órgãos públicos para manter links e acervos normativos acessíveis sem falhas durante todo o concurso."
+  ],
+  "fonte": "texto integral"
+ },
+ "2666902": {
+  "resumo": "O projeto atualiza o Código Tributário Nacional para aprimorar a cobrança de dívidas e o combate a fraudes empresariais. Ele estabelece regras para responsabilizar empresas do mesmo grupo econômico quando houver abuso ou confusão de patrimônio e inclui moedas virtuais e fundos de investimento no bloqueio de bens. Além disso, facilita o compartilhamento eletrônico de informações sob sigilo fiscal entre órgãos públicos de fiscalização e de investigação criminal.",
+  "mudancas": [
+   "Permite o bloqueio judicial de criptoativos, cotas de fundos de investimento e contas de pagamento de devedores de tributos.",
+   "Define que empresas de um mesmo grupo só respondem por dívidas tributárias de outras se houver comprovada confusão patrimonial ou desvio de finalidade.",
+   "Autoriza o compartilhamento eletrônico de dados protegidos por sigilo fiscal entre órgãos de regulação, fiscalização e persecução penal, mediante convênios.",
+   "Permite que o Fisco divulgue dados estatísticos consolidados e anonimizados sem que isso seja considerado quebra de sigilo fiscal."
+  ],
+  "a_favor": [
+   "Dificulta a ocultação de patrimônio por devedores que usam empresas de fachada, fundos e ativos digitais para não pagar tributos.",
+   "Traz segurança jurídica para empresas regulares ao deixar claro que a simples sociedade em grupo econômico não gera cobrança automática de dívidas de parceiros.",
+   "Aumenta a eficiência e a agilidade do Estado no combate ao contrabando, descaminho, pirataria e concorrência desleal por meio da cooperação entre órgãos."
+  ],
+  "contra": [
+   "O compartilhamento eletrônico e contínuo de dados fiscais entre diferentes órgãos governamentais pode suscitar preocupações sobre a preservação da privacidade e o risco de vazamentos.",
+   "A possibilidade de repasse de informações a órgãos fiscalizadores sem a exigência de processo administrativo prévio pode ser vista como uma flexibilização excessiva do sigilo fiscal.",
+   "A inclusão de medidas cautelares e a busca rápida de múltiplos tipos de bens podem gerar bloqueios excessivos de recursos operacionais de empresas durante disputas tributárias."
+  ],
+  "fonte": "texto integral"
  }
 }
