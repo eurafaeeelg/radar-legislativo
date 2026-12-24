@@ -2798,5 +2798,101 @@
    "A inclusão de medidas cautelares e a busca rápida de múltiplos tipos de bens podem gerar bloqueios excessivos de recursos operacionais de empresas durante disputas tributárias."
   ],
   "fonte": "texto integral"
+ },
+ "2668547": {
+  "resumo": "O projeto de lei determina que o dinheiro arrecadado pelo governo federal com o Imposto Seletivo sobre cigarros e outros produtos de tabaco seja dividido igualmente entre a saúde e a educação públicas. Esses recursos deverão reforçar o atendimento no SUS e o funcionamento das escolas sem substituir os pisos mínimos já exigidos pela Constituição. O texto também obriga a União a divulgar na internet dados detalhados e abertos sobre quanto arrecadou e como aplicou esses valores.",
+  "mudancas": [
+   "Cinquenta por cento do imposto federal recolhido sobre derivados do tabaco passa a ser investido exclusivamente em ações e serviços públicos de saúde.",
+   "Os outros cinquenta por cento são direcionados unicamente para a manutenção e desenvolvimento do ensino público.",
+   "O dinheiro transferido não substitui as obrigações constitucionais de investimento mínimo em saúde e educação, funcionando como verba adicional.",
+   "A União terá de disponibilizar dados na internet sobre a arrecadação por categoria de produto e a prestação de contas de todos os pagamentos efetuados."
+  ],
+  "a_favor": [
+   "Compensa os gastos do sistema público de saúde no tratamento de doenças graves causadas pelo consumo de tabaco.",
+   "Cria uma fonte regular de recursos para reforçar a infraestrutura e o funcionamento das escolas públicas.",
+   "Garante maior transparência e controle social sobre o destino dos impostos arrecadados com produtos nocivos à saúde."
+  ],
+  "contra": [
+   "Engessa o orçamento federal ao vincular receitas, diminuindo a flexibilidade do governo para redirecionar verbas em situações de emergência.",
+   "Cria dependência orçamentária de uma fonte de receita incerta, já que o objetivo do imposto é justamente desestimular a compra desses produtos ao longo do tempo.",
+   "Pode aumentar a complexidade da gestão fiscal e dos controles orçamentários exigidos dos órgãos públicos federais."
+  ],
+  "fonte": "texto integral"
+ },
+ "2668546": {
+  "resumo": "O projeto prevê dar prioridade e aumentar os benefícios da delação premiada para acusados que ajudarem a localizar bens e valores de grande porte de organizações criminosas. A proposta também autoriza o Estado a fornecer ajuda financeira e suporte para que o delator e sua família possam se mudar e recomeçar a vida profissional longe do alcance da facção. O objetivo principal é sufocar financeiramente o crime organizado e destinar os recursos apreendidos para a União.",
+  "mudancas": [
+   "Prioriza e aumenta os benefícios penais para quem ajudar a identificar e recuperar patrimônio financeiro expressivo de facções ou de laranjas.",
+   "Inclui a possibilidade de auxílio estatal para realocação residencial, social e profissional do delator e de seus familiares fora da área dominada pelo grupo criminoso.",
+   "Aplica as regras do Programa Federal de Assistência a Vítimas e Testemunhas Ameaçadas para garantir a proteção de quem colaborar com informações financeiras relevantes.",
+   "Foca os acordos de cooperação no sequestro, apreensão e perda de bens ilícitos em favor da União."
+  ],
+  "a_favor": [
+   "Atinge a estrutura econômica das facções, impedindo que continuem financiando novas atividades ilegais mesmo após a prisão de integrantes.",
+   "Encoraja revelações cruciais sobre rotas financeiras e lavagem de dinheiro ao proteger os informantes do medo de represálias.",
+   "Permite que o patrimônio recuperado seja revertido para fundos de segurança pública e combate às drogas."
+  ],
+  "contra": [
+   "Pode ser visto como a concessão de privilégios ou benefícios excessivos a indivíduos envolvidos em crimes graves.",
+   "Gera novos custos para o poder público ao exigir suporte contínuo de proteção, moradia e recolocação profissional aos delatores e suas famílias.",
+   "Pode estimular acordos focados excessivamente no retorno financeiro em detrimento de uma punição penal mais rigorosa."
+  ],
+  "fonte": "texto integral"
+ },
+ "2668545": {
+  "resumo": "O projeto determina que os Conselhos de Medicina criem um canal digital específico para receber comunicações anônimas sobre médicos que se apresentam como especialistas sem possuir o devido Registro de Qualificação de Especialista (RQE). O objetivo é facilitar o envio de provas, como fotos e links da internet, para subsidiar a fiscalização da publicidade médica. As mensagens anônimas servirão apenas para orientar investigações preliminares, sem aplicação de punição imediata.",
+  "mudancas": [
+   "Criação de um canal digital nos Conselhos de Medicina para envio anônimo de relatos, fotos, vídeos e links sobre suposta falsa qualificação médica.",
+   "Possibilidade de acompanhar o andamento do relato por meio de número de protocolo, mesmo sem se identificar.",
+   "Proteção de dados e garantia de sigilo caso o informante decida fornecer sua identidade voluntariamente.",
+   "Avisos anônimos servirão apenas para direcionar a fiscalização, exigindo comprovação prévia e direito de defesa antes de qualquer punição."
+  ],
+  "a_favor": [
+   "Evita que profissionais ou pacientes deixem de relatar irregularidades por medo de exposição, constrangimento ou retaliações.",
+   "Protege os pacientes contra propagandas enganosas nas redes sociais e valoriza a formação dos médicos formalmente especializados.",
+   "Fortalece os instrumentos de fiscalização dos Conselhos Regionais de Medicina diante do avanço da publicidade em plataformas digitais."
+  ],
+  "contra": [
+   "O uso de relatos anônimos pode favorecer comunicações infundadas ou disputas entre profissionais, exigindo cautela e triagem prévia pelos conselhos.",
+   "Pode gerar receio de que a medida restrinja indevidamente a divulgação legal de outras qualificações acadêmicas e o trabalho de médicos não especialistas.",
+   "Demanda estrutura e recursos dos conselhos para realizar diligências preliminares e filtrar avisos que não trazem elementos mínimos de prova."
+  ],
+  "fonte": "texto integral"
+ },
+ "2668205": {
+  "resumo": "O projeto extingue o mecanismo de cobrança chamado split payment, que prevê o recolhimento automático de tributos no momento em que o pagamento de uma venda é realizado. A proposta altera normas da regulamentação da reforma tributária para proibir que o imposto seja retido diretamente na transação financeira. Com isso, os valores das vendas deixam de sofrer essa separação automática de tributos.",
+  "mudancas": [
+   "Elimina o recolhimento automático e imediato de tributos (IBS e CBS) durante a liquidação do pagamento de compras e vendas.",
+   "Proíbe a criação ou aplicação desse tipo de retenção financeira por meio de decretos ou normas infralegais, mesmo que seja opcional.",
+   "Permite que o próprio comprador recolha os tributos devidos na operação quando aplicável.",
+   "Garante a validade de créditos, pagamentos e devoluções que já tenham ocorrido antes da mudança na lei."
+  ],
+  "a_favor": [
+   "Evita a retenção imediata de receitas, protegendo o fluxo de caixa e o capital de giro das empresas.",
+   "Reduz custos e entraves operacionais que prejudicam a competitividade, em especial de micro, pequenas e médias empresas e do agronegócio.",
+   "Preserva a autonomia financeira das empresas e evita penalizar contribuintes que já cumprem suas obrigações fiscais regularmente."
+  ],
+  "contra": [
+   "O documento apresentado não registra argumentos contrários à proposta nem as justificativas de quem defende a retenção automática."
+  ],
+  "fonte": "texto integral"
+ },
+ "2668190": {
+  "resumo": "O projeto estabelece que o Ministério Público Federal e o Ministério Público Militar devem atuar em conjunto na apuração de mortes, torturas e maus-tratos ocorridos em prisões ou estabelecimentos sob controle das Forças Armadas. Cada órgão mantém sua autonomia para entrar com ações judiciais pertinentes às suas áreas de atuação. Em situações de divergência entre as duas instituições sobre quem deve agir, a decisão caberá ao Procurador-Geral da República.",
+  "mudancas": [
+   "Obriga a atuação conjunta do Ministério Público Militar e do Ministério Público Federal na investigação de mortes, torturas ou maus-tratos em locais sob administração das Forças Armadas.",
+   "Preserva a autonomia e a competência de cada órgão para ingressar com as respectivas ações judiciais cabíveis.",
+   "Estabelece que divergências sobre atribuições ou medidas entre os dois ramos do Ministério Público serão resolvidas pelo Procurador-Geral da República."
+  ],
+  "a_favor": [
+   "A justificativa afirma que mortes sob custódia militar ultrapassam a disciplina interna da caserna e exigem a defesa dos direitos humanos pelo Ministério Público Federal.",
+   "Argumenta-se que a cooperação fortalece os freios e contrapesos e garante apurações mais céleres, imparciais e abrangentes.",
+   "Defende-se que a medida evita conflitos negativos de atribuição e alinha as investigações aos tratados internacionais de proteção à vida e à integridade física."
+  ],
+  "contra": [
+   "O texto indica a possibilidade de surgirem divergências de entendimento ou disputas de atribuição entre os dois ramos do Ministério Público, exigindo a mediação do Procurador-Geral da República.",
+   "Pode suscitar questionamentos sobre a sobreposição de funções em áreas tradicionalmente vinculadas à atuação do Ministério Público Militar na caserna."
+  ],
+  "fonte": "texto integral"
  }
 }
