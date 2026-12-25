@@ -2894,5 +2894,102 @@
    "Pode suscitar questionamentos sobre a sobreposição de funções em áreas tradicionalmente vinculadas à atuação do Ministério Público Militar na caserna."
   ],
   "fonte": "texto integral"
+ },
+ "2668550": {
+  "resumo": "O projeto cria a figura do infrator ambiental contumaz, destinada a pessoas e empresas que descumprem a legislação de proteção à natureza repetidamente. A proposta estabelece sanções administrativas graduais para quem tem histórico recorrente de danos não reparados ou multas não pagas. Além disso, proíbe esses infratores de participar de licitações públicas e cria um cadastro nacional para divulgar seus nomes.",
+  "mudancas": [
+   "Cria o Cadastro Nacional de Infratores Ambientais Contumazes, com divulgação pública do nome ou razão social dos penalizados.",
+   "Proíbe quem for declarado infrator contumaz de participar de licitações, firmar contratos com a administração pública e obter concessões florestais.",
+   "Prevê restrições como veto a financiamentos de bancos públicos, cancelamento de benefícios fiscais e exigência de seguro ambiental para renovar licenças.",
+   "Permite que o infrator saia do cadastro caso pague integralmente as multas pendentes e comprove a reparação do dano ambiental causado."
+  ],
+  "a_favor": [
+   "Combate o uso do descumprimento reiterado da lei como estratégia econômica ou modelo vantajoso de negócio.",
+   "Diferencia o infrator eventual daquele que ignora embargos e decisões administrativas sistematicamente.",
+   "Estimula a cobrança de multas atrasadas e força a efetiva reparação e recuperação de áreas degradadas."
+  ],
+  "contra": [
+   "Pode ser questionado sob o argumento de configurar sanção política restritiva à livre atividade econômica das empresas.",
+   "Aplica medidas financeiras e operacionais severas, como a vedação a crédito oficial e perda de incentivos fiscais.",
+   "Considera infrações e descumprimentos ocorridos nos três anos anteriores para classificar a contumácia, o que pode suscitar debates sobre segurança jurídica."
+  ],
+  "fonte": "texto integral"
+ },
+ "2668548": {
+  "resumo": "O projeto cria uma indenização automática para passageiros de transporte público coletivo em caso de atrasos a partir de 10 minutos, interrupções ou acidentes. O valor da compensação varia de 10 a 100 vezes o preço da passagem e deve ser pago diretamente pelas empresas operadoras, sem repasse para a tarifa ou para o poder público. O usuário pode receber o valor em créditos de viagem válidos por no mínimo dois anos ou solicitar o pagamento em dinheiro.",
+  "mudancas": [
+   "Passageiros passam a receber crédito de 10 a 50 vezes a tarifa por atrasos acima de 10 minutos, e de 100 vezes em acidentes ou situações de risco grave.",
+   "O ressarcimento deve cair automaticamente em até 5 dias úteis para quem usa bilhete eletrônico, com opção de pedir o valor em dinheiro.",
+   "Quem paga em dinheiro ou não tem cadastro pode pedir a reparação apresentando comprovantes simples, como fotos, recibos ou localização do celular.",
+   "As empresas de transporte são proibidas de repassar esses custos para o valor da tarifa ou pedir reequilíbrio financeiro dos contratos aos governos."
+  ],
+  "a_favor": [
+   "Compensa diretamente o cidadão que perde tempo e compromissos com falhas recorrentes no transporte público.",
+   "Cria um incentivo financeiro direto para que as concessionárias invistam na manutenção e na pontualidade do serviço.",
+   "Facilita o acesso à reparação ao torná-la automática, dispensando a necessidade de entrar com ações judiciais para valores pequenos."
+  ],
+  "contra": [
+   "A proibição de repasse de custos e de revisão contratual, inclusive para contratos em vigor, pode gerar questionamentos jurídicos pelas empresas.",
+   "Valores de indenização de até 100 vezes a tarifa podem sobrecarregar financeiramente operadoras de transporte em linhas com histórico frequente de panes.",
+   "A comprovação por meios alternativos, como fotos ou declarações, pode trazer dificuldades operacionais na validação dos pedidos manuais."
+  ],
+  "fonte": "texto integral"
+ },
+ "2668531": {
+  "resumo": "O projeto impede que a redução geral de incentivos fiscais federais atinja as vendas de mercadorias destinadas à Zona Franca de Manaus. Ele assegura expressamente a manutenção da alíquota zero de PIS e Cofins para empresas localizadas fora da região que vendem produtos para consumo ou industrialização no polo fabril. A medida busca anular uma interpretação da Receita Federal que previa o corte parcial desse benefício.",
+  "mudancas": [
+   "Mantém a alíquota zero de PIS e Cofins sobre vendas de mercadorias destinadas ao consumo ou industrialização na Zona Franca de Manaus.",
+   "Garante que empresas situadas fora da área incentivada continuem aproveitando a isenção ao vender para a Zona Franca de Manaus.",
+   "Afasta a aplicação do corte linear de incentivos federais sobre essas operações comerciais específicas."
+  ],
+  "a_favor": [
+   "Evita insegurança jurídica provocada por entendimentos do Poder Executivo e da Receita Federal.",
+   "Protege o regime constitucional da Zona Franca de Manaus e a competitividade industrial da Amazônia.",
+   "Contribui para a preservação ambiental ao apoiar um modelo sustentável de desenvolvimento regional."
+  ],
+  "contra": [
+   "Contraria o entendimento da Receita Federal que defendia a aplicação da redução linear sobre esse benefício fiscal.",
+   "Limita o alcance do corte de incentivos tributários previsto nas regras gerais da Lei Complementar nº 224 de 2025."
+  ],
+  "fonte": "texto integral"
+ },
+ "2668476": {
+  "resumo": "O projeto impede o corte de incentivos fiscais sobre vendas de mercadorias destinadas à Zona Franca de Manaus feitas por empresas de outras regiões. A proposta assegura que essas operações continuem com alíquota zero de PIS e Cofins. Com isso, busca-se proteger as regras tributárias especiais voltadas ao desenvolvimento da Amazônia.",
+  "mudancas": [
+   "Mantém a alíquota zero de PIS e Cofins na venda de mercadorias de empresas de fora para a Zona Franca de Manaus.",
+   "Exclui essas operações comerciais da redução geral de benefícios tributários federais.",
+   "Afasta a interpretação da Receita Federal que pretendia diminuir o benefício fiscal dessas transações."
+  ],
+  "a_favor": [
+   "Garante a segurança jurídica e a competitividade do Polo Industrial de Manaus.",
+   "Preserva a geração de empregos e renda em um setor central para a economia da Amazônia.",
+   "Mantém um modelo de desenvolvimento regional considerado aliado da preservação ambiental."
+  ],
+  "contra": [
+   "Dificulta os esforços de ajuste fiscal da União ao restringir o corte linear de incentivos e desonerações.",
+   "Contraria a interpretação técnica da Receita Federal que previa a redução uniforme dos benefícios tributários.",
+   "Pode ser questionado por manter tratamentos tributários diferenciados em relação a outras regiões do país."
+  ],
+  "fonte": "texto integral"
+ },
+ "2668127": {
+  "resumo": "O projeto permite que pessoas com deficiência que recebem o Benefício de Prestação Continuada (BPC) trabalhem como microempreendedores individuais (MEI) e tenham direito ao auxílio-inclusão sem cancelamento definitivo do benefício. A proposta também autoriza que familiares cuidadores se formalizem como MEI sem que seus ganhos sejam somados à renda da casa para cortar o BPC da pessoa cuidada. O objetivo é incentivar o trabalho e a previdência sem retirar a segurança financeira dessas famílias.",
+  "mudancas": [
+   "A pessoa com deficiência que recebe BPC pode abrir MEI e receber o auxílio-inclusão, tendo o BPC apenas suspenso em vez de cancelado de vez.",
+   "A renda obtida como MEI por um cuidador familiar não entra no cálculo da renda da casa para concessão ou manutenção do BPC do parente idoso ou com deficiência.",
+   "Caso o negócio seja encerrado, o BPC suspenso pode ser restabelecido de forma mais rápida e prioritária, sem exigir nova perícia médica.",
+   "O processo de abertura de MEI passa a informar expressamente os cidadãos sobre as regras de suspensão e preservação dos benefícios sociais."
+  ],
+  "a_favor": [
+   "Incentiva a inclusão produtiva e a independência financeira de pessoas com deficiência e de quem se dedica ao trabalho de cuidado.",
+   "Garante acesso à Previdência Social e proteção trabalhista aos cuidadores, que muitas vezes ficam na informalidade por medo de prejudicar o BPC da família.",
+   "Oferece segurança jurídica e regras objetivas, evitando que pequenas receitas temporárias tirem a renda básica de famílias vulneráveis."
+  ],
+  "contra": [
+   "Pode elevar as despesas da assistência social ao conceder mais auxílios-inclusão e manter pagamentos do BPC que antes seriam cancelados por excesso de renda.",
+   "Pode trazer dificuldades operacionais e fiscais para verificar se o cuidador realmente atende aos critérios no Cadastro Único sem desvios de finalidade.",
+   "Sua aplicação prática depende de previsão e compensação orçamentária prévia pelo governo federal, o que pode atrasar a execução da medida."
+  ],
+  "fonte": "texto integral"
  }
 }
